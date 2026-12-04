@@ -63,13 +63,13 @@
     <div class="sectionbar-row">
       <div class="sect-active">
         <a href="/" class="sect on sect-wide">
-          <b class="sect-title">This Week in Austin</b><span class="sect-meta"> · Dec 3 – Dec 10</span>        </a>
+          <b class="sect-title">This Week in Austin</b><span class="sect-meta"> · Dec 4 – Dec 11</span>        </a>
         <div class="scoreboard" role="group" aria-label="Filter by format">
-          <button class="score score-70mm score-zero" data-filter-format="70mm" type="button">
+          <button class="score score-70mm" data-filter-format="70mm" type="button">
             <span class="score-label">70mm</span>
             <span class="score-num">
-              <span class="score-count">0</span>
-              <img class="score-face" src="/s/img/cinemaxxing-frown-cyan.png" width="16" height="16" alt="" aria-hidden="true">
+              <span class="score-count">1</span>
+              <img class="score-face" src="/s/img/cinemaxxing-smile-cyan.png" width="16" height="16" alt="" aria-hidden="true">
             </span>
           </button>
           <button class="score score-imax" data-filter-format="imax" type="button">
@@ -88,13 +88,13 @@
           <button class="score score-dolby" data-filter-format="dolby" type="button">
             <span class="score-label">Dolby</span>
             <span class="score-num">
-              <span class="score-count">5</span>
+              <span class="score-count">6</span>
             </span>
           </button>
           <button class="score score-hdr" data-filter-format="hdr" type="button">
             <span class="score-label">4K Barco HDR</span>
             <span class="score-num">
-              <span class="score-count">2</span>
+              <span class="score-count">3</span>
             </span>
           </button>
         </div>
@@ -108,53 +108,53 @@
 <h1 class="sr-only">Austin Movie Showtimes This Week — IMAX, 70mm, 35mm Film Prints &amp; Repertory</h1>
 <!-- Day selector — today + the next days; each backed by a tinted poster from that day -->
 <div class="week-days" id="weekDays" role="tablist" aria-label="Pick a day">
-  <button class="week-day" data-iso="2026-12-03" role="tab"
-          aria-selected="false" type="button"
-          style="--day-tint: var(--f-70mm)">
-    <span class="week-day-dow"><span class="dow-lg js-daypart" data-sunset="1796340600000">Tonight</span><span class="dow-sm js-daypart" data-sunset="1796340600000">Today</span></span>
-    <span class="week-day-date">Dec 3</span>
-  </button>
   <button class="week-day week-day-on" data-iso="2026-12-04" role="tab"
           aria-selected="true" type="button"
-          style="--day-tint: var(--f-imax); --day-bg: url('https://image.tmdb.org/t/p/w500/t0zYMWVgI04TaPfKRmsDWzHkwJ2.jpg')">
-    <span class="week-day-dow"><span class="dow-lg">Tomorrow</span><span class="dow-sm">Fri</span></span>
+          style="--day-tint: var(--f-70mm); --day-bg: url('https://image.tmdb.org/t/p/w500/oat42hUw8XzKYUmfy0YLAxYd484.jpg')">
+    <span class="week-day-dow"><span class="dow-lg js-daypart" data-sunset="1796427000000">Today</span><span class="dow-sm js-daypart" data-sunset="1796427000000">Today</span></span>
     <span class="week-day-date">Dec 4</span>
   </button>
   <button class="week-day" data-iso="2026-12-05" role="tab"
           aria-selected="false" type="button"
-          style="--day-tint: var(--f-35mm); --day-bg: url('https://image.tmdb.org/t/p/w500/5ffVOGY3x3Sn3jovzvycJeizpks.jpg')">
-    <span class="week-day-dow"><span class="dow-lg">Sat</span><span class="dow-sm">Sat</span></span>
+          style="--day-tint: var(--f-imax); --day-bg: url('https://image.tmdb.org/t/p/w500/t0zYMWVgI04TaPfKRmsDWzHkwJ2.jpg')">
+    <span class="week-day-dow"><span class="dow-lg">Tomorrow</span><span class="dow-sm">Sat</span></span>
     <span class="week-day-date">Dec 5</span>
   </button>
   <button class="week-day" data-iso="2026-12-06" role="tab"
           aria-selected="false" type="button"
-          style="--day-tint: var(--accent); --day-bg: url('https://image.tmdb.org/t/p/w500/eOoCzH0MqeGr2taUZO4SwG416PF.jpg')">
+          style="--day-tint: var(--f-35mm); --day-bg: url('https://image.tmdb.org/t/p/w500/5ffVOGY3x3Sn3jovzvycJeizpks.jpg')">
     <span class="week-day-dow"><span class="dow-lg">Sun</span><span class="dow-sm">Sun</span></span>
     <span class="week-day-date">Dec 6</span>
   </button>
   <button class="week-day" data-iso="2026-12-07" role="tab"
           aria-selected="false" type="button"
-          style="--day-tint: var(--f-hdr); --day-bg: url('https://image.tmdb.org/t/p/w500/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg')">
+          style="--day-tint: var(--accent); --day-bg: url('https://image.tmdb.org/t/p/w500/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg')">
     <span class="week-day-dow"><span class="dow-lg">Mon</span><span class="dow-sm">Mon</span></span>
     <span class="week-day-date">Dec 7</span>
   </button>
   <button class="week-day" data-iso="2026-12-08" role="tab"
           aria-selected="false" type="button"
-          style="--day-tint: var(--gold); --day-bg: url('https://image.tmdb.org/t/p/w500/oOleziEempUPu96jkGs0Pj6tKxj.jpg')">
+          style="--day-tint: var(--f-hdr); --day-bg: url('https://image.tmdb.org/t/p/w500/oOleziEempUPu96jkGs0Pj6tKxj.jpg')">
     <span class="week-day-dow"><span class="dow-lg">Tue</span><span class="dow-sm">Tue</span></span>
     <span class="week-day-date">Dec 8</span>
   </button>
   <button class="week-day" data-iso="2026-12-09" role="tab"
           aria-selected="false" type="button"
-          style="--day-tint: var(--f-imax); --day-bg: url('https://image.tmdb.org/t/p/w500/5XwMDn2acQZ3CHuJ3EDXLg348G3.jpg')">
+          style="--day-tint: var(--gold); --day-bg: url('https://image.tmdb.org/t/p/w500/5XwMDn2acQZ3CHuJ3EDXLg348G3.jpg')">
     <span class="week-day-dow"><span class="dow-lg">Wed</span><span class="dow-sm">Wed</span></span>
     <span class="week-day-date">Dec 9</span>
   </button>
   <button class="week-day" data-iso="2026-12-10" role="tab"
           aria-selected="false" type="button"
-          style="--day-tint: var(--f-70mm); --day-bg: url('https://image.tmdb.org/t/p/w500/iOb2fjXLbpJgyQXe46n1WtGCnaa.jpg')">
+          style="--day-tint: var(--f-imax); --day-bg: url('https://image.tmdb.org/t/p/w500/iOb2fjXLbpJgyQXe46n1WtGCnaa.jpg')">
     <span class="week-day-dow"><span class="dow-lg">Thu</span><span class="dow-sm">Thu</span></span>
     <span class="week-day-date">Dec 10</span>
+  </button>
+  <button class="week-day" data-iso="2026-12-11" role="tab"
+          aria-selected="false" type="button"
+          style="--day-tint: var(--f-70mm); --day-bg: url('https://image.tmdb.org/t/p/w500/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg')">
+    <span class="week-day-dow"><span class="dow-lg">Fri</span><span class="dow-sm">Fri</span></span>
+    <span class="week-day-date">Dec 11</span>
   </button>
 </div>
 
@@ -166,6 +166,7 @@
   </div>
   <div class="chips" data-chip-group="venue" aria-label="Filter by venue">
     <button class="chip chip-on" data-filter-venue="" type="button">All venues</button>
+    <button class="chip" data-filter-venue="Cinemark Dallas XD and IMAX" type="button">Cinemark Dallas XD and IMAX</button>
     <button class="chip" data-filter-venue="Bob Bullock IMAX" type="button">Bob Bullock IMAX</button>
     <button class="chip" data-filter-venue="Austin Film Society Cinema" type="button">Austin Film Society Cinema</button>
     <button class="chip" data-filter-venue="Alamo Drafthouse" type="button">Alamo Drafthouse</button>
@@ -175,23 +176,16 @@
     <button class="chip" data-filter-venue="We Luv Video" type="button">We Luv Video</button>
     <button class="chip" data-filter-venue="AMC Barton Creek Square 14" type="button">AMC Barton Creek Square 14</button>
     <button class="chip" data-filter-venue="AMC DINE-IN Tech Ridge 10" type="button">AMC DINE-IN Tech Ridge 10</button>
+    <button class="chip" data-filter-venue="AMC Rivercenter 11 with Alamo IMAX" type="button">AMC Rivercenter 11 with Alamo IMAX</button>
   </div>
   <select class="venue-select" aria-label="Filter by venue">
     <option value="">All venues</option>
-<option value="Bob Bullock IMAX">Bob Bullock IMAX</option><option value="Austin Film Society Cinema">Austin Film Society Cinema</option><option value="Alamo Drafthouse">Alamo Drafthouse</option><option value="Hyperreal Film Club">Hyperreal Film Club</option><option value="Paramount Theatre">Paramount Theatre</option><option value="Violet Crown Cinema">Violet Crown Cinema</option><option value="We Luv Video">We Luv Video</option><option value="AMC Barton Creek Square 14">AMC Barton Creek Square 14</option><option value="AMC DINE-IN Tech Ridge 10">AMC DINE-IN Tech Ridge 10</option>  </select>
+<option value="Cinemark Dallas XD and IMAX">Cinemark Dallas XD and IMAX</option><option value="Bob Bullock IMAX">Bob Bullock IMAX</option><option value="Austin Film Society Cinema">Austin Film Society Cinema</option><option value="Alamo Drafthouse">Alamo Drafthouse</option><option value="Hyperreal Film Club">Hyperreal Film Club</option><option value="Paramount Theatre">Paramount Theatre</option><option value="Violet Crown Cinema">Violet Crown Cinema</option><option value="We Luv Video">We Luv Video</option><option value="AMC Barton Creek Square 14">AMC Barton Creek Square 14</option><option value="AMC DINE-IN Tech Ridge 10">AMC DINE-IN Tech Ridge 10</option><option value="AMC Rivercenter 11 with Alamo IMAX">AMC Rivercenter 11 with Alamo IMAX</option>  </select>
 </div>
 
 
 <!-- One day's By-Format / By-Time views at a time — same shared macros as Tonight -->
 <div class="week-body" id="weekBody">
-  <div class="dayviews" data-iso="2026-12-03" hidden>
-    <div class="view view-format">
-</div>
-
-    <div class="view view-time">
-</div>
-
-  </div>
   <div class="dayviews" data-iso="2026-12-04">
     <div class="view view-format">
   <section class="psec" data-format="imax">
@@ -413,7 +407,7 @@
     </ul>
   </section>
   <section class="psec" data-format="more">
-    <div class="psec-h"><span class="fmt-badge badge-more">More Tomorrow</span></div>
+    <div class="psec-h"><span class="fmt-badge badge-more">More Today</span></div>
     <ul class="posters">
 <li class="ptile" data-venues="Violet Crown Cinema" data-format="more" data-film="The Hunger Games: Sunrise on the Reaping">
   <button class="ptile-btn" type="button" aria-haspopup="dialog">
@@ -1833,7 +1827,7 @@
     </ul>
   </section>
   <section class="psec" data-format="more">
-    <div class="psec-h"><span class="fmt-badge badge-more">More Saturday</span></div>
+    <div class="psec-h"><span class="fmt-badge badge-more">More Tomorrow</span></div>
     <ul class="posters">
 <li class="ptile" data-venues="We Luv Video" data-format="more" data-film="Toon Time!">
   <button class="ptile-btn" type="button" aria-haspopup="dialog">
@@ -8671,6 +8665,560 @@
 <img src="https://image.tmdb.org/t/p/w500/aTgwm9t1z7PIOGa06lGY6ITlh3i.jpg" alt="" loading="lazy">          </span>
           <span class="tcard-body">
             <span class="tcard-title">Christmas at Pee Wee&#39;s Playhouse presented by Sage Studio &amp; Gallery <span class="yr">1988</span></span>
+            <span class="tcard-venue">Hyperreal Film Club</span>
+          </span>
+        </button>
+      </li>
+    </ul>
+  </section>
+</div>
+
+  </div>
+  <div class="dayviews" data-iso="2026-12-11" hidden>
+    <div class="view view-format">
+  <section class="psec" data-format="70mm">
+    <div class="psec-h"><span class="fmt-badge badge-70mm">70mm</span></div>
+    <ul class="posters" style="grid-template-columns: repeat(1, var(--pw))">
+<li class="ptile" data-venues="Cinemark Dallas XD and IMAX,AMC Rivercenter 11 with Alamo IMAX" data-format="70mm" data-film="The Odyssey">
+  <button class="ptile-btn" type="button" aria-haspopup="dialog">
+    <span class="ptile-poster">
+<img src="https://image.tmdb.org/t/p/w500/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg" alt="The Odyssey" loading="lazy">      <span class="ptile-times">
+<span class="ptime">12:35 AM</span><span class="ptime">8:15 AM</span><span class="ptime">12:20 PM</span><span class="ptime">2:00 PM</span><span class="ptime ptime-more">+4</span>      </span>
+    </span>
+    <span class="ptile-title">The Odyssey <span class="yr">2026</span></span>
+  </button>
+  <template class="ptile-detail">
+    <div class="fdetail">
+      <div class="fdetail-poster"><img src="https://image.tmdb.org/t/p/w500/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg" alt=""></div>
+      <div class="fdetail-main">
+<span class="fdetail-badges"><span class="badge badge-70mm">70mm</span></span>        <h3 class="fdetail-title">The Odyssey <span class="yr">2026</span></h3>
+<div class="fdetail-facts">2h 53m · Adventure · Christopher Nolan</div><a class="film-lb" href="https://letterboxd.com/tmdb/1368337/" target="_blank" rel="noopener">Letterboxd ↗</a><p class="fdetail-syn">Odysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War. Throughout his voyage, he is forced to confront the whims of gods, mythological monsters, and trials that stretch both his cunning and his humanity to the breaking point.</p>        <div class="fdetail-venues">
+          <div class="fv">
+            <div class="fv-name">Cinemark Dallas XD and IMAX <span class="fv-loc">· Dallas</span></div>
+            <div class="times">
+<a class="t" href="https://www.cinemark.com/TicketSeatMap/?TheaterId=207&amp;ShowtimeId=654917&amp;CinemarkMovieId=104867&amp;Showtime=2026-12-12T00:35:00" target="_blank" rel="noopener">12:35 AM</a><a class="t" href="https://www.cinemark.com/TicketSeatMap/?TheaterId=207&amp;ShowtimeId=654917&amp;CinemarkMovieId=104867&amp;Showtime=2026-12-12T00:35:00" target="_blank" rel="noopener">8:15 AM</a><a class="t" href="https://www.cinemark.com/TicketSeatMap/?TheaterId=207&amp;ShowtimeId=654917&amp;CinemarkMovieId=104867&amp;Showtime=2026-12-12T00:35:00" target="_blank" rel="noopener">12:20 PM</a><a class="t" href="https://www.cinemark.com/TicketSeatMap/?TheaterId=207&amp;ShowtimeId=654917&amp;CinemarkMovieId=104867&amp;Showtime=2026-12-12T00:35:00" target="_blank" rel="noopener">4:25 PM</a><a class="t" href="https://www.cinemark.com/TicketSeatMap/?TheaterId=207&amp;ShowtimeId=654917&amp;CinemarkMovieId=104867&amp;Showtime=2026-12-12T00:35:00" target="_blank" rel="noopener">8:30 PM</a>            </div>
+          </div>
+          <div class="fv">
+            <div class="fv-name">AMC Rivercenter 11 with Alamo IMAX <span class="fv-loc">· San Antonio</span></div>
+            <div class="times">
+<a class="t" href="https://www.amctheatres.com/movie-theatres/san-antonio/amc-rivercenter-11-with-alamo-imax/showtimes" target="_blank" rel="noopener">2:00 PM</a><a class="t" href="https://www.amctheatres.com/movie-theatres/san-antonio/amc-rivercenter-11-with-alamo-imax/showtimes" target="_blank" rel="noopener">6:00 PM</a><a class="t" href="https://www.amctheatres.com/movie-theatres/san-antonio/amc-rivercenter-11-with-alamo-imax/showtimes" target="_blank" rel="noopener">10:00 PM</a>            </div>
+          </div>
+        </div>
+      </div>
+<div class="fdetail-venue-icons" aria-hidden="true"><img src="/s/logos/cinemark.png?v=17ede21a" alt=""><img src="/s/logos/alamo.png?v=17ede21a" alt=""></div>    </div>
+  </template>
+</li>
+    </ul>
+  </section>
+  <section class="psec" data-format="dolby">
+    <div class="psec-h"><span class="fmt-badge badge-dolby">Dolby</span></div>
+    <ul class="posters" style="grid-template-columns: repeat(2, var(--pw))">
+<li class="ptile" data-venues="AMC Barton Creek Square 14,AMC DINE-IN Tech Ridge 10" data-format="dolby" data-film="Project Hail Mary ">
+  <button class="ptile-btn" type="button" aria-haspopup="dialog">
+    <span class="ptile-poster">
+<img src="https://image.tmdb.org/t/p/w500/iOb2fjXLbpJgyQXe46n1WtGCnaa.jpg" alt="Project Hail Mary " loading="lazy">      <span class="ptile-times">
+<span class="ptime">2:15 PM</span><span class="ptime">4:00 PM</span>      </span>
+    </span>
+    <span class="ptile-title">Project Hail Mary  <span class="yr">2026</span></span>
+  </button>
+  <template class="ptile-detail">
+    <div class="fdetail">
+      <div class="fdetail-poster"><img src="https://image.tmdb.org/t/p/w500/iOb2fjXLbpJgyQXe46n1WtGCnaa.jpg" alt=""></div>
+      <div class="fdetail-main">
+<span class="fdetail-badges"><span class="badge badge-dolby">Dolby</span><span class="aud-badge badge-atmos">Atmos</span></span>        <h3 class="fdetail-title">Project Hail Mary  <span class="yr">2026</span></h3>
+<div class="fdetail-facts">2h 37m · Science Fiction · Phil Lord</div><a class="film-lb" href="https://letterboxd.com/tmdb/687163/" target="_blank" rel="noopener">Letterboxd ↗</a><p class="fdetail-syn">Science teacher Ryland Grace wakes up on a spaceship light years from home with no recollection of who he is or how he got there. As his memory returns, he begins to uncover his mission: solve the riddle of the mysterious substance causing the sun to die out. He must call on his scientific knowledge and unorthodox ideas to save everything on Earth from extinction.</p>        <div class="fdetail-venues">
+          <div class="fv">
+            <div class="fv-name">AMC Barton Creek Square 14</div>
+            <div class="times">
+<a class="t" href="https://www.amctheatres.com/movie-theatres/austin/amc-barton-creek-square-14/showtimes" target="_blank" rel="noopener">4:00 PM</a>            </div>
+          </div>
+          <div class="fv">
+            <div class="fv-name">AMC DINE-IN Tech Ridge 10</div>
+            <div class="times">
+<a class="t" href="https://www.amctheatres.com/movie-theatres/austin/amc-dine-in-tech-ridge-10/showtimes" target="_blank" rel="noopener">2:15 PM</a>            </div>
+          </div>
+        </div>
+      </div>
+<div class="fdetail-venue-icons" aria-hidden="true"><img src="/s/logos/amc.png?v=17ede21a" alt=""></div>    </div>
+  </template>
+</li>
+<li class="ptile" data-venues="AMC DINE-IN Tech Ridge 10" data-format="dolby" data-film="The Odyssey">
+  <button class="ptile-btn" type="button" aria-haspopup="dialog">
+    <span class="ptile-poster">
+<img src="https://image.tmdb.org/t/p/w500/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg" alt="The Odyssey" loading="lazy">      <span class="ptile-times">
+<span class="ptime">6:00 PM</span>      </span>
+    </span>
+    <span class="ptile-title">The Odyssey <span class="yr">2026</span></span>
+  </button>
+  <template class="ptile-detail">
+    <div class="fdetail">
+      <div class="fdetail-poster"><img src="https://image.tmdb.org/t/p/w500/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg" alt=""></div>
+      <div class="fdetail-main">
+<span class="fdetail-badges"><span class="badge badge-dolby">Dolby</span><span class="aud-badge badge-atmos">Atmos</span></span>        <h3 class="fdetail-title">The Odyssey <span class="yr">2026</span></h3>
+<div class="fdetail-facts">2h 53m · Adventure · Christopher Nolan</div><a class="film-lb" href="https://letterboxd.com/tmdb/1368337/" target="_blank" rel="noopener">Letterboxd ↗</a><p class="fdetail-syn">Odysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War. Throughout his voyage, he is forced to confront the whims of gods, mythological monsters, and trials that stretch both his cunning and his humanity to the breaking point.</p>        <div class="fdetail-venues">
+          <div class="fv">
+            <div class="fv-name">AMC DINE-IN Tech Ridge 10</div>
+            <div class="times">
+<a class="t" href="https://www.amctheatres.com/movie-theatres/austin/amc-dine-in-tech-ridge-10/showtimes" target="_blank" rel="noopener">6:00 PM</a>            </div>
+          </div>
+        </div>
+      </div>
+<div class="fdetail-venue-icons" aria-hidden="true"><img src="/s/logos/amc.png?v=17ede21a" alt=""></div>    </div>
+  </template>
+</li>
+    </ul>
+  </section>
+  <section class="psec" data-format="hdr">
+    <div class="psec-h"><span class="fmt-badge badge-hdr">4K Barco HDR</span></div>
+    <ul class="posters" style="grid-template-columns: repeat(1, var(--pw))">
+<li class="ptile" data-venues="Alamo Drafthouse" data-format="hdr" data-film="The Odyssey">
+  <button class="ptile-btn" type="button" aria-haspopup="dialog">
+    <span class="ptile-poster">
+<img src="https://image.tmdb.org/t/p/w500/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg" alt="The Odyssey" loading="lazy">      <span class="ptile-times">
+<span class="ptime">3:45 PM</span><span class="ptime">6:00 PM</span>      </span>
+    </span>
+    <span class="ptile-title">The Odyssey <span class="yr">2026</span></span>
+  </button>
+  <template class="ptile-detail">
+    <div class="fdetail">
+      <div class="fdetail-poster"><img src="https://image.tmdb.org/t/p/w500/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg" alt=""></div>
+      <div class="fdetail-main">
+<span class="fdetail-badges"><span class="badge badge-hdr">4K Barco HDR</span></span>        <h3 class="fdetail-title">The Odyssey <span class="yr">2026</span></h3>
+<div class="fdetail-facts">2h 53m · Adventure · Christopher Nolan</div><a class="film-lb" href="https://letterboxd.com/tmdb/1368337/" target="_blank" rel="noopener">Letterboxd ↗</a><p class="fdetail-syn">Odysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War. Throughout his voyage, he is forced to confront the whims of gods, mythological monsters, and trials that stretch both his cunning and his humanity to the breaking point.</p>        <div class="fdetail-venues">
+          <div class="fv">
+            <div class="fv-name">Alamo Lakeline</div>
+            <div class="times">
+<a class="t" href="https://drafthouse.com/austin/show/the-odyssey" target="_blank" rel="noopener">3:45 PM</a>            </div>
+          </div>
+          <div class="fv">
+            <div class="fv-name">Alamo South Lamar</div>
+            <div class="times">
+<a class="t" href="https://drafthouse.com/austin/show/the-odyssey" target="_blank" rel="noopener">6:00 PM</a>            </div>
+          </div>
+        </div>
+      </div>
+<div class="fdetail-venue-icons" aria-hidden="true"><img src="/s/logos/alamo.png?v=17ede21a" alt=""></div>    </div>
+  </template>
+</li>
+    </ul>
+  </section>
+  <section class="psec" data-format="more">
+    <div class="psec-h"><span class="fmt-badge badge-more">More Friday</span></div>
+    <ul class="posters">
+<li class="ptile" data-venues="Alamo Drafthouse" data-format="more" data-film="The Holiday">
+  <button class="ptile-btn" type="button" aria-haspopup="dialog">
+    <span class="ptile-poster">
+<img src="https://image.tmdb.org/t/p/w500/h1ITOpvJN3Tw4Sy60w2QTfYMvdd.jpg" alt="The Holiday" loading="lazy">      <span class="ptile-times">
+<span class="ptime">12:30 PM</span><span class="ptime">1:00 PM</span>      </span>
+    </span>
+    <span class="ptile-title">The Holiday <span class="yr">2006</span></span>
+  </button>
+  <template class="ptile-detail">
+    <div class="fdetail">
+      <div class="fdetail-poster"><img src="https://image.tmdb.org/t/p/w500/h1ITOpvJN3Tw4Sy60w2QTfYMvdd.jpg" alt=""></div>
+      <div class="fdetail-main">
+        <h3 class="fdetail-title">The Holiday <span class="yr">2006</span></h3>
+<div class="fdetail-facts">2h 16m · Comedy · Nancy Meyers</div><a class="film-lb" href="https://letterboxd.com/tmdb/1581/" target="_blank" rel="noopener">Letterboxd ↗</a><p class="fdetail-syn">Two women, one American and one British, swap homes at Christmastime following bad breakups. Each woman finds romance with a local man but realizes that the imminent return home may end the relationship.</p>        <div class="fdetail-venues">
+          <div class="fv">
+            <div class="fv-name">Alamo Slaughter Lane</div>
+            <div class="times">
+<a class="t" href="https://drafthouse.com/austin/show/special-event-the-holiday-20th-anniversary" target="_blank" rel="noopener">12:30 PM</a>            </div>
+          </div>
+          <div class="fv">
+            <div class="fv-name">Alamo Lakeline</div>
+            <div class="times">
+<a class="t" href="https://drafthouse.com/austin/show/special-event-the-holiday-20th-anniversary" target="_blank" rel="noopener">1:00 PM</a>            </div>
+          </div>
+        </div>
+      </div>
+<div class="fdetail-venue-icons" aria-hidden="true"><img src="/s/logos/alamo.png?v=17ede21a" alt=""></div>    </div>
+  </template>
+</li>
+<li class="ptile" data-venues="Hyperreal Film Club" data-format="more" data-film="The Quest for Emerald Mountain and Planes, Trains, and Automobiles">
+  <button class="ptile-btn" type="button" aria-haspopup="dialog">
+    <span class="ptile-poster">
+<img src="https://image.tmdb.org/t/p/w500/j3ofqjbciAm8tvbXn2Bkjufsl7Z.jpg" alt="The Quest for Emerald Mountain and Planes, Trains, and Automobiles" loading="lazy">      <span class="ptile-times">
+<span class="ptime">7:30 PM</span>      </span>
+    </span>
+    <span class="ptile-title">The Quest for Emerald Mountain and Planes, Trains, and Automobiles <span class="yr">2026</span></span>
+  </button>
+  <template class="ptile-detail">
+    <div class="fdetail">
+      <div class="fdetail-poster"><img src="https://image.tmdb.org/t/p/w500/j3ofqjbciAm8tvbXn2Bkjufsl7Z.jpg" alt=""></div>
+      <div class="fdetail-main">
+        <h3 class="fdetail-title">The Quest for Emerald Mountain and Planes, Trains, and Automobiles <span class="yr">2026</span></h3>
+<div class="fdetail-facts">20m · Michael Perkins</div><a class="film-lb" href="https://letterboxd.com/tmdb/1781440/" target="_blank" rel="noopener">Letterboxd ↗</a><p class="fdetail-event">The vitals: 7:00 ~ Doors 7:30 ~ US Premiere of ATX-made short film &#34;The Quest for Emerald Mountain&#34; with filmmakers Michael Perkins and Silas Acosta Following ~ PLANES, TRAINS, AND AUTOMOBILES About the short film: Set against the arid mountains and wide skies of West Texas, two best friends chase the perfect photo for a model train and in doing so, create an unexpected portrait of intimacy, creativity, and tenderness in male friendship. From filmmaker Michael Perkins ~ &#34;The Quest for Emerald Mountain is a story…</p><p class="fdetail-syn">Set against the arid mountains and wide skies of West Texas, two best friends chase the perfect photo for a model train and in doing so, create an unexpected portrait of intimacy, creativity, and tenderness in male friendship.</p>        <div class="fdetail-venues">
+          <div class="fv">
+            <div class="fv-name">Hyperreal Film Club</div>
+            <div class="times">
+<a class="t" href="https://hyperrealfilm.club/events/12-11/quest-for-emerald-mountain-planes-trains-automobiles-movie-screening-584e4" target="_blank" rel="noopener">7:30 PM</a>            </div>
+          </div>
+        </div>
+      </div>
+<div class="fdetail-venue-icons" aria-hidden="true"><img src="/s/logos/hyperreal.png?v=17ede21a" alt=""></div>    </div>
+  </template>
+</li>
+<li class="ptile" data-venues="Austin Film Society Cinema" data-format="more" data-film="Roy from Space">
+  <button class="ptile-btn" type="button" aria-haspopup="dialog">
+    <span class="ptile-poster">
+<img src="https://image.tmdb.org/t/p/w500/ejhxDLefZfuA043zj3GGzOqO8Vi.jpg" alt="Roy from Space" loading="lazy">      <span class="ptile-times">
+<span class="ptime">9:00 PM</span>      </span>
+    </span>
+    <span class="ptile-title">Roy from Space <span class="yr">1983</span></span>
+  </button>
+  <template class="ptile-detail">
+    <div class="fdetail">
+      <div class="fdetail-poster"><img src="https://image.tmdb.org/t/p/w500/ejhxDLefZfuA043zj3GGzOqO8Vi.jpg" alt=""></div>
+      <div class="fdetail-main">
+        <h3 class="fdetail-title">Roy from Space <span class="yr">1983</span></h3>
+<div class="fdetail-facts">1h 4m · Animation · Héctor López Carmona, Rafael Ángel Gil, and Ulises Pérez Aguirre</div><a class="film-lb" href="https://letterboxd.com/tmdb/347163/" target="_blank" rel="noopener">Letterboxd ↗</a><p class="fdetail-syn">In this unauthorized adaptation of the first two Flash Gordon story arcs, the world&#39;s greatest astronaut, Roy del Espacio, is sent to Mars with Dr. Faz and psychologist Helena to investigate the cosmic rays coming from the planet. What ensues is a space epic of recognizable proportions.</p>        <div class="fdetail-venues">
+          <div class="fv">
+            <div class="fv-name">Austin Film Society Cinema</div>
+            <div class="times">
+<a class="t" href="https://austinfilmsociety.my.salesforce-sites.com/ticket/#/instances/a3CUQ00000ZhMyq2AF" target="_blank" rel="noopener">9:00 PM</a>            </div>
+          </div>
+        </div>
+      </div>
+<div class="fdetail-venue-icons" aria-hidden="true"><img src="/s/logos/austin-film-society.png?v=17ede21a" alt=""></div>    </div>
+  </template>
+</li>
+<li class="ptile" data-venues="Alamo Drafthouse" data-format="more" data-film="Red Snow">
+  <button class="ptile-btn" type="button" aria-haspopup="dialog">
+    <span class="ptile-poster">
+<img src="https://image.tmdb.org/t/p/w500/gKpsfpUtleiVTBInYnVRHq669nV.jpg" alt="Red Snow" loading="lazy">      <span class="ptile-times">
+<span class="ptime">9:45 PM</span><span class="ptime">10:30 PM</span>      </span>
+    </span>
+    <span class="ptile-title">Red Snow <span class="yr">2021</span></span>
+  </button>
+  <template class="ptile-detail">
+    <div class="fdetail">
+      <div class="fdetail-poster"><img src="https://image.tmdb.org/t/p/w500/gKpsfpUtleiVTBInYnVRHq669nV.jpg" alt=""></div>
+      <div class="fdetail-main">
+        <h3 class="fdetail-title">Red Snow <span class="yr">2021</span></h3>
+<div class="fdetail-facts">1h 20m · Horror · Sean Nichols Lynch</div><a class="film-lb" href="https://letterboxd.com/tmdb/774454/" target="_blank" rel="noopener">Letterboxd ↗</a><p class="fdetail-syn">A struggling vampire romance novelist must defend herself against real-life vampires during Christmas in Lake Tahoe.</p>        <div class="fdetail-venues">
+          <div class="fv">
+            <div class="fv-name">Alamo South Lamar</div>
+            <div class="times">
+<a class="t" href="https://drafthouse.com/austin/show/red-snow" target="_blank" rel="noopener">9:45 PM</a>            </div>
+          </div>
+          <div class="fv">
+            <div class="fv-name">Alamo Mueller</div>
+            <div class="times">
+<a class="t" href="https://drafthouse.com/austin/show/red-snow" target="_blank" rel="noopener">10:30 PM</a>            </div>
+          </div>
+        </div>
+      </div>
+<div class="fdetail-venue-icons" aria-hidden="true"><img src="/s/logos/alamo.png?v=17ede21a" alt=""></div>    </div>
+  </template>
+</li>
+<li class="ptile" data-venues="Hyperreal Film Club" data-format="more" data-film="Shock Infinity">
+  <button class="ptile-btn" type="button" aria-haspopup="dialog">
+    <span class="ptile-poster">
+<img src="https://image.tmdb.org/t/p/w500/pgl0cF46dzARmeZ4fHTOtq6DQUZ.jpg" alt="Shock Infinity" loading="lazy">      <span class="ptile-times">
+<span class="ptime">10:30 PM</span>      </span>
+    </span>
+    <span class="ptile-title">Shock Infinity <span class="yr">2025</span></span>
+  </button>
+  <template class="ptile-detail">
+    <div class="fdetail">
+      <div class="fdetail-poster"><img src="https://image.tmdb.org/t/p/w500/pgl0cF46dzARmeZ4fHTOtq6DQUZ.jpg" alt=""></div>
+      <div class="fdetail-main">
+        <h3 class="fdetail-title">Shock Infinity <span class="yr">2025</span></h3>
+<div class="fdetail-facts">1h 56m · Comedy · Jake Griswold</div><a class="film-lb" href="https://letterboxd.com/tmdb/1600635/" target="_blank" rel="noopener">Letterboxd ↗</a><p class="fdetail-event">The vitals: 10:00 ~ Doors 10:30 ~ SHOCK INFINITY featuring talkback with filmmaker Jake Griswold and start Katherine Vaughn part of our Discovery Zone: Roadshow series Katherine Vaughn stars in a psychotronic triptych of tales, each a different genre &amp; shot with a different camera (1080p, 4K &amp; VHS). A pair of high school wastoids are recruited by a bubblegum dealer to be the opening act for a touring post punk girl group; a teen girl on a family trip to visit her uncle at his secluded country home makes a strange…</p><p class="fdetail-syn">The tour of post punk girl group Wen is thrown off course by a scheming nightclub owner, setting off an adventure through time and space.</p>        <div class="fdetail-venues">
+          <div class="fv">
+            <div class="fv-name">Hyperreal Film Club</div>
+            <div class="times">
+<a class="t" href="https://hyperrealfilm.club/events/12-11/shock-infinity-movie-screening" target="_blank" rel="noopener">10:30 PM</a>            </div>
+          </div>
+        </div>
+      </div>
+<div class="fdetail-venue-icons" aria-hidden="true"><img src="/s/logos/hyperreal.png?v=17ede21a" alt=""></div>    </div>
+  </template>
+</li>
+    </ul>
+  </section>
+</div>
+
+    <div class="view view-time">
+  <section class="tslot">
+    <div class="tslot-h"><span class="tslot-time">12:35 AM</span></div>
+    <ul class="tslot-films">
+      <li class="tcard" data-format="70mm" data-venues="Cinemark Dallas XD and IMAX" data-film="The Odyssey">
+        <button class="tcard-btn" type="button" aria-haspopup="dialog">
+          <span class="tcard-poster">
+<img src="https://image.tmdb.org/t/p/w500/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg" alt="" loading="lazy">          </span>
+          <span class="tcard-body">
+            <span class="tcard-title">The Odyssey <span class="yr">2026</span> <span class="badge badge-70mm tcard-badge">70mm</span></span>
+            <span class="tcard-venue">Cinemark Dallas XD and IMAX <span class="fv-loc">· Dallas</span></span>
+          </span>
+        </button>
+      </li>
+    </ul>
+  </section>
+  <section class="tslot">
+    <div class="tslot-h"><span class="tslot-time">8:15 AM</span></div>
+    <ul class="tslot-films">
+      <li class="tcard" data-format="70mm" data-venues="Cinemark Dallas XD and IMAX" data-film="The Odyssey">
+        <button class="tcard-btn" type="button" aria-haspopup="dialog">
+          <span class="tcard-poster">
+<img src="https://image.tmdb.org/t/p/w500/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg" alt="" loading="lazy">          </span>
+          <span class="tcard-body">
+            <span class="tcard-title">The Odyssey <span class="yr">2026</span> <span class="badge badge-70mm tcard-badge">70mm</span></span>
+            <span class="tcard-venue">Cinemark Dallas XD and IMAX <span class="fv-loc">· Dallas</span></span>
+          </span>
+        </button>
+      </li>
+    </ul>
+  </section>
+  <section class="tslot">
+    <div class="tslot-h"><span class="tslot-time">12:20 PM</span></div>
+    <ul class="tslot-films">
+      <li class="tcard" data-format="70mm" data-venues="Cinemark Dallas XD and IMAX" data-film="The Odyssey">
+        <button class="tcard-btn" type="button" aria-haspopup="dialog">
+          <span class="tcard-poster">
+<img src="https://image.tmdb.org/t/p/w500/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg" alt="" loading="lazy">          </span>
+          <span class="tcard-body">
+            <span class="tcard-title">The Odyssey <span class="yr">2026</span> <span class="badge badge-70mm tcard-badge">70mm</span></span>
+            <span class="tcard-venue">Cinemark Dallas XD and IMAX <span class="fv-loc">· Dallas</span></span>
+          </span>
+        </button>
+      </li>
+    </ul>
+  </section>
+  <section class="tslot">
+    <div class="tslot-h"><span class="tslot-time">12:30 PM</span></div>
+    <ul class="tslot-films">
+      <li class="tcard" data-format="other" data-venues="Alamo Drafthouse" data-film="The Holiday">
+        <button class="tcard-btn" type="button" aria-haspopup="dialog">
+          <span class="tcard-poster">
+<img src="https://image.tmdb.org/t/p/w500/h1ITOpvJN3Tw4Sy60w2QTfYMvdd.jpg" alt="" loading="lazy">          </span>
+          <span class="tcard-body">
+            <span class="tcard-title">The Holiday <span class="yr">2006</span></span>
+            <span class="tcard-venue">Alamo Slaughter Lane</span>
+          </span>
+        </button>
+      </li>
+    </ul>
+  </section>
+  <section class="tslot">
+    <div class="tslot-h"><span class="tslot-time">1:00 PM</span></div>
+    <ul class="tslot-films">
+      <li class="tcard" data-format="other" data-venues="Alamo Drafthouse" data-film="The Holiday">
+        <button class="tcard-btn" type="button" aria-haspopup="dialog">
+          <span class="tcard-poster">
+<img src="https://image.tmdb.org/t/p/w500/h1ITOpvJN3Tw4Sy60w2QTfYMvdd.jpg" alt="" loading="lazy">          </span>
+          <span class="tcard-body">
+            <span class="tcard-title">The Holiday <span class="yr">2006</span></span>
+            <span class="tcard-venue">Alamo Lakeline</span>
+          </span>
+        </button>
+      </li>
+    </ul>
+  </section>
+  <section class="tslot">
+    <div class="tslot-h"><span class="tslot-time">2:00 PM</span></div>
+    <ul class="tslot-films">
+      <li class="tcard" data-format="70mm" data-venues="AMC Rivercenter 11 with Alamo IMAX" data-film="The Odyssey">
+        <button class="tcard-btn" type="button" aria-haspopup="dialog">
+          <span class="tcard-poster">
+<img src="https://image.tmdb.org/t/p/w500/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg" alt="" loading="lazy">          </span>
+          <span class="tcard-body">
+            <span class="tcard-title">The Odyssey <span class="yr">2026</span> <span class="badge badge-70mm tcard-badge">70mm</span></span>
+            <span class="tcard-venue">AMC Rivercenter 11 with Alamo IMAX <span class="fv-loc">· San Antonio</span></span>
+          </span>
+        </button>
+      </li>
+    </ul>
+  </section>
+  <section class="tslot">
+    <div class="tslot-h"><span class="tslot-time">2:15 PM</span></div>
+    <ul class="tslot-films">
+      <li class="tcard" data-format="dolby" data-venues="AMC DINE-IN Tech Ridge 10" data-film="Project Hail Mary ">
+        <button class="tcard-btn" type="button" aria-haspopup="dialog">
+          <span class="tcard-poster">
+<img src="https://image.tmdb.org/t/p/w500/iOb2fjXLbpJgyQXe46n1WtGCnaa.jpg" alt="" loading="lazy">          </span>
+          <span class="tcard-body">
+            <span class="tcard-title">Project Hail Mary  <span class="yr">2026</span> <span class="badge badge-dolby tcard-badge">Dolby</span> <span class="aud-badge badge-atmos">Atmos</span></span>
+            <span class="tcard-venue">AMC DINE-IN Tech Ridge 10</span>
+          </span>
+        </button>
+      </li>
+    </ul>
+  </section>
+  <section class="tslot">
+    <div class="tslot-h"><span class="tslot-time">3:45 PM</span></div>
+    <ul class="tslot-films">
+      <li class="tcard" data-format="hdr" data-venues="Alamo Drafthouse" data-film="The Odyssey">
+        <button class="tcard-btn" type="button" aria-haspopup="dialog">
+          <span class="tcard-poster">
+<img src="https://image.tmdb.org/t/p/w500/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg" alt="" loading="lazy">          </span>
+          <span class="tcard-body">
+            <span class="tcard-title">The Odyssey <span class="yr">2026</span> <span class="badge badge-hdr tcard-badge">4K Barco HDR</span></span>
+            <span class="tcard-venue">Alamo Lakeline</span>
+          </span>
+        </button>
+      </li>
+    </ul>
+  </section>
+  <section class="tslot">
+    <div class="tslot-h"><span class="tslot-time">4:00 PM</span></div>
+    <ul class="tslot-films">
+      <li class="tcard" data-format="dolby" data-venues="AMC Barton Creek Square 14" data-film="Project Hail Mary ">
+        <button class="tcard-btn" type="button" aria-haspopup="dialog">
+          <span class="tcard-poster">
+<img src="https://image.tmdb.org/t/p/w500/iOb2fjXLbpJgyQXe46n1WtGCnaa.jpg" alt="" loading="lazy">          </span>
+          <span class="tcard-body">
+            <span class="tcard-title">Project Hail Mary  <span class="yr">2026</span> <span class="badge badge-dolby tcard-badge">Dolby</span> <span class="aud-badge badge-atmos">Atmos</span></span>
+            <span class="tcard-venue">AMC Barton Creek Square 14</span>
+          </span>
+        </button>
+      </li>
+    </ul>
+  </section>
+  <section class="tslot">
+    <div class="tslot-h"><span class="tslot-time">4:25 PM</span></div>
+    <ul class="tslot-films">
+      <li class="tcard" data-format="70mm" data-venues="Cinemark Dallas XD and IMAX" data-film="The Odyssey">
+        <button class="tcard-btn" type="button" aria-haspopup="dialog">
+          <span class="tcard-poster">
+<img src="https://image.tmdb.org/t/p/w500/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg" alt="" loading="lazy">          </span>
+          <span class="tcard-body">
+            <span class="tcard-title">The Odyssey <span class="yr">2026</span> <span class="badge badge-70mm tcard-badge">70mm</span></span>
+            <span class="tcard-venue">Cinemark Dallas XD and IMAX <span class="fv-loc">· Dallas</span></span>
+          </span>
+        </button>
+      </li>
+    </ul>
+  </section>
+  <section class="tslot">
+    <div class="tslot-h"><span class="tslot-time">6:00 PM</span></div>
+    <ul class="tslot-films">
+      <li class="tcard" data-format="dolby" data-venues="AMC DINE-IN Tech Ridge 10" data-film="The Odyssey">
+        <button class="tcard-btn" type="button" aria-haspopup="dialog">
+          <span class="tcard-poster">
+<img src="https://image.tmdb.org/t/p/w500/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg" alt="" loading="lazy">          </span>
+          <span class="tcard-body">
+            <span class="tcard-title">The Odyssey <span class="yr">2026</span> <span class="badge badge-dolby tcard-badge">Dolby</span> <span class="aud-badge badge-atmos">Atmos</span></span>
+            <span class="tcard-venue">AMC DINE-IN Tech Ridge 10</span>
+          </span>
+        </button>
+      </li>
+      <li class="tcard" data-format="hdr" data-venues="Alamo Drafthouse" data-film="The Odyssey">
+        <button class="tcard-btn" type="button" aria-haspopup="dialog">
+          <span class="tcard-poster">
+<img src="https://image.tmdb.org/t/p/w500/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg" alt="" loading="lazy">          </span>
+          <span class="tcard-body">
+            <span class="tcard-title">The Odyssey <span class="yr">2026</span> <span class="badge badge-hdr tcard-badge">4K Barco HDR</span></span>
+            <span class="tcard-venue">Alamo South Lamar</span>
+          </span>
+        </button>
+      </li>
+      <li class="tcard" data-format="70mm" data-venues="AMC Rivercenter 11 with Alamo IMAX" data-film="The Odyssey">
+        <button class="tcard-btn" type="button" aria-haspopup="dialog">
+          <span class="tcard-poster">
+<img src="https://image.tmdb.org/t/p/w500/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg" alt="" loading="lazy">          </span>
+          <span class="tcard-body">
+            <span class="tcard-title">The Odyssey <span class="yr">2026</span> <span class="badge badge-70mm tcard-badge">70mm</span></span>
+            <span class="tcard-venue">AMC Rivercenter 11 with Alamo IMAX <span class="fv-loc">· San Antonio</span></span>
+          </span>
+        </button>
+      </li>
+    </ul>
+  </section>
+  <section class="tslot">
+    <div class="tslot-h"><span class="tslot-time">7:30 PM</span></div>
+    <ul class="tslot-films">
+      <li class="tcard" data-format="other" data-venues="Hyperreal Film Club" data-film="The Quest for Emerald Mountain and Planes, Trains, and Automobiles">
+        <button class="tcard-btn" type="button" aria-haspopup="dialog">
+          <span class="tcard-poster">
+<img src="https://image.tmdb.org/t/p/w500/j3ofqjbciAm8tvbXn2Bkjufsl7Z.jpg" alt="" loading="lazy">          </span>
+          <span class="tcard-body">
+            <span class="tcard-title">The Quest for Emerald Mountain and Planes, Trains, and Automobiles <span class="yr">2026</span></span>
+            <span class="tcard-venue">Hyperreal Film Club</span>
+          </span>
+        </button>
+      </li>
+    </ul>
+  </section>
+  <section class="tslot">
+    <div class="tslot-h"><span class="tslot-time">8:30 PM</span></div>
+    <ul class="tslot-films">
+      <li class="tcard" data-format="70mm" data-venues="Cinemark Dallas XD and IMAX" data-film="The Odyssey">
+        <button class="tcard-btn" type="button" aria-haspopup="dialog">
+          <span class="tcard-poster">
+<img src="https://image.tmdb.org/t/p/w500/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg" alt="" loading="lazy">          </span>
+          <span class="tcard-body">
+            <span class="tcard-title">The Odyssey <span class="yr">2026</span> <span class="badge badge-70mm tcard-badge">70mm</span></span>
+            <span class="tcard-venue">Cinemark Dallas XD and IMAX <span class="fv-loc">· Dallas</span></span>
+          </span>
+        </button>
+      </li>
+    </ul>
+  </section>
+  <section class="tslot">
+    <div class="tslot-h"><span class="tslot-time">9:00 PM</span></div>
+    <ul class="tslot-films">
+      <li class="tcard" data-format="other" data-venues="Austin Film Society Cinema" data-film="Roy from Space">
+        <button class="tcard-btn" type="button" aria-haspopup="dialog">
+          <span class="tcard-poster">
+<img src="https://image.tmdb.org/t/p/w500/ejhxDLefZfuA043zj3GGzOqO8Vi.jpg" alt="" loading="lazy">          </span>
+          <span class="tcard-body">
+            <span class="tcard-title">Roy from Space <span class="yr">1983</span></span>
+            <span class="tcard-venue">Austin Film Society Cinema</span>
+          </span>
+        </button>
+      </li>
+    </ul>
+  </section>
+  <section class="tslot">
+    <div class="tslot-h"><span class="tslot-time">9:45 PM</span></div>
+    <ul class="tslot-films">
+      <li class="tcard" data-format="other" data-venues="Alamo Drafthouse" data-film="Red Snow">
+        <button class="tcard-btn" type="button" aria-haspopup="dialog">
+          <span class="tcard-poster">
+<img src="https://image.tmdb.org/t/p/w500/gKpsfpUtleiVTBInYnVRHq669nV.jpg" alt="" loading="lazy">          </span>
+          <span class="tcard-body">
+            <span class="tcard-title">Red Snow <span class="yr">2021</span></span>
+            <span class="tcard-venue">Alamo South Lamar</span>
+          </span>
+        </button>
+      </li>
+    </ul>
+  </section>
+  <section class="tslot">
+    <div class="tslot-h"><span class="tslot-time">10:00 PM</span></div>
+    <ul class="tslot-films">
+      <li class="tcard" data-format="70mm" data-venues="AMC Rivercenter 11 with Alamo IMAX" data-film="The Odyssey">
+        <button class="tcard-btn" type="button" aria-haspopup="dialog">
+          <span class="tcard-poster">
+<img src="https://image.tmdb.org/t/p/w500/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg" alt="" loading="lazy">          </span>
+          <span class="tcard-body">
+            <span class="tcard-title">The Odyssey <span class="yr">2026</span> <span class="badge badge-70mm tcard-badge">70mm</span></span>
+            <span class="tcard-venue">AMC Rivercenter 11 with Alamo IMAX <span class="fv-loc">· San Antonio</span></span>
+          </span>
+        </button>
+      </li>
+    </ul>
+  </section>
+  <section class="tslot">
+    <div class="tslot-h"><span class="tslot-time">10:30 PM</span></div>
+    <ul class="tslot-films">
+      <li class="tcard" data-format="other" data-venues="Alamo Drafthouse" data-film="Red Snow">
+        <button class="tcard-btn" type="button" aria-haspopup="dialog">
+          <span class="tcard-poster">
+<img src="https://image.tmdb.org/t/p/w500/gKpsfpUtleiVTBInYnVRHq669nV.jpg" alt="" loading="lazy">          </span>
+          <span class="tcard-body">
+            <span class="tcard-title">Red Snow <span class="yr">2021</span></span>
+            <span class="tcard-venue">Alamo Mueller</span>
+          </span>
+        </button>
+      </li>
+      <li class="tcard" data-format="other" data-venues="Hyperreal Film Club" data-film="Shock Infinity">
+        <button class="tcard-btn" type="button" aria-haspopup="dialog">
+          <span class="tcard-poster">
+<img src="https://image.tmdb.org/t/p/w500/pgl0cF46dzARmeZ4fHTOtq6DQUZ.jpg" alt="" loading="lazy">          </span>
+          <span class="tcard-body">
+            <span class="tcard-title">Shock Infinity <span class="yr">2025</span></span>
             <span class="tcard-venue">Hyperreal Film Club</span>
           </span>
         </button>
