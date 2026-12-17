@@ -68,7 +68,7 @@
           <button class="score score-70mm" data-filter-format="70mm" type="button">
             <span class="score-label">70mm</span>
             <span class="score-num">
-              <span class="score-count">3</span>
+              <span class="score-count">2</span>
               <img class="score-face" src="/s/img/cinemaxxing-smile-cyan.png" width="16" height="16" alt="" aria-hidden="true">
             </span>
           </button>
@@ -88,13 +88,13 @@
           <button class="score score-dolby" data-filter-format="dolby" type="button">
             <span class="score-label">Dolby</span>
             <span class="score-num">
-              <span class="score-count">3</span>
+              <span class="score-count">2</span>
             </span>
           </button>
           <button class="score score-hdr" data-filter-format="hdr" type="button">
             <span class="score-label">4K Barco HDR</span>
             <span class="score-num">
-              <span class="score-count">3</span>
+              <span class="score-count">2</span>
             </span>
           </button>
         </div>
@@ -108,14 +108,14 @@
 <h1 class="sr-only">Austin Movie Showtimes This Week — IMAX, 70mm, 35mm Film Prints &amp; Repertory</h1>
 <!-- Day selector — today + the next days; each backed by a tinted poster from that day -->
 <div class="week-days" id="weekDays" role="tablist" aria-label="Pick a day">
-  <button class="week-day week-day-on" data-iso="2026-12-16" role="tab"
-          aria-selected="true" type="button"
-          style="--day-tint: var(--f-70mm); --day-bg: url('https://image.tmdb.org/t/p/w500/iOb2fjXLbpJgyQXe46n1WtGCnaa.jpg')">
+  <button class="week-day" data-iso="2026-12-16" role="tab"
+          aria-selected="false" type="button"
+          style="--day-tint: var(--f-70mm)">
     <span class="week-day-dow"><span class="dow-lg js-daypart" data-sunset="1797463920000">Tonight</span><span class="dow-sm js-daypart" data-sunset="1797463920000">Today</span></span>
     <span class="week-day-date">Dec 16</span>
   </button>
-  <button class="week-day" data-iso="2026-12-17" role="tab"
-          aria-selected="false" type="button"
+  <button class="week-day week-day-on" data-iso="2026-12-17" role="tab"
+          aria-selected="true" type="button"
           style="--day-tint: var(--f-imax); --day-bg: url('https://image.tmdb.org/t/p/w500/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg')">
     <span class="week-day-dow"><span class="dow-lg">Tomorrow</span><span class="dow-sm">Thu</span></span>
     <span class="week-day-date">Dec 17</span>
@@ -186,391 +186,15 @@
 
 <!-- One day's By-Format / By-Time views at a time — same shared macros as Tonight -->
 <div class="week-body" id="weekBody">
-  <div class="dayviews" data-iso="2026-12-16">
+  <div class="dayviews" data-iso="2026-12-16" hidden>
     <div class="view view-format">
-  <section class="psec" data-format="70mm">
-    <div class="psec-h"><span class="fmt-badge badge-70mm">70mm</span></div>
-    <ul class="posters" style="grid-template-columns: repeat(2, var(--pw))">
-<li class="ptile" data-venues="Cinemark Dallas XD and IMAX" data-format="70mm" data-film="Dune: Part Three Insider Screenings in IMAX 70MM">
-  <button class="ptile-btn" type="button" aria-haspopup="dialog">
-    <span class="ptile-poster">
-<img class="poster-logo" src="/s/logos/cinemark.png?v=a6b1041d" alt="" loading="lazy">      <span class="ptile-times">
-<span class="ptime">10:00 PM</span>      </span>
-    </span>
-    <span class="ptile-title">Dune: Part Three Insider Screenings in IMAX 70MM</span>
-  </button>
-  <template class="ptile-detail">
-    <div class="fdetail">
-      <div class="fdetail-poster"><img class="poster-logo" src="/s/logos/cinemark.png?v=a6b1041d" alt=""></div>
-      <div class="fdetail-main">
-<span class="fdetail-badges"><span class="badge badge-70mm">70mm</span></span>        <h3 class="fdetail-title">Dune: Part Three Insider Screenings in IMAX 70MM</h3>
-        <div class="fdetail-venues">
-          <div class="fv">
-            <div class="fv-name">Cinemark Dallas XD and IMAX <span class="fv-loc">· Dallas</span></div>
-            <div class="times">
-<a class="t" href="https://www.cinemark.com/TicketSeatMap/?TheaterId=207&amp;ShowtimeId=656871&amp;CinemarkMovieId=112487&amp;Showtime=2026-12-16T22:00:00" target="_blank" rel="noopener">10:00 PM</a>            </div>
-          </div>
-        </div>
-      </div>
-<div class="fdetail-venue-icons" aria-hidden="true"><img src="/s/logos/cinemark.png?v=a6b1041d" alt=""></div>    </div>
-  </template>
-</li>
-<li class="ptile" data-venues="Alamo Drafthouse" data-format="70mm" data-film="Dune: Part Three">
-  <button class="ptile-btn" type="button" aria-haspopup="dialog">
-    <span class="ptile-poster">
-<img src="https://image.tmdb.org/t/p/w500/glt0v4I89rMWstDNCaFXc5SNyO1.jpg" alt="Dune: Part Three" loading="lazy"><span class="ptile-event">Advance Screening</span>      <span class="ptile-times">
-<span class="ptime">9:40 PM</span>      </span>
-    </span>
-    <span class="ptile-title">Dune: Part Three <span class="yr">2026</span></span>
-  </button>
-  <template class="ptile-detail">
-    <div class="fdetail">
-      <div class="fdetail-poster"><img src="https://image.tmdb.org/t/p/w500/glt0v4I89rMWstDNCaFXc5SNyO1.jpg" alt=""></div>
-      <div class="fdetail-main">
-<span class="fdetail-badges"><span class="badge badge-70mm">70mm</span></span>        <h3 class="fdetail-title">Dune: Part Three <span class="yr">2026</span> <span class="ev-label">Advance Screening</span></h3>
-<div class="fdetail-facts">2h 31m · Science Fiction · Denis Villeneuve</div><a class="film-lb" href="https://letterboxd.com/tmdb/1170608/" target="_blank" rel="noopener">Letterboxd ↗</a><p class="fdetail-event">When Denis Villeneuve hit the scene with PRISONERS, who could have known he’d eventually be whispering to sand worms and communing with the desert on the biggest cinematic scale imaginable? Nearly two decades after Paul Atreides (Timothée Chalamet) seized control of the Imperium, the bill for all that power has finally come due. Reunited with Chani and haunted by visions of collapse, Paul faces rebellion, betrayal, terrifying new enemies, and the unsettling possibility that we should have stopped rooting for…</p><p class="fdetail-syn">Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most.</p>        <div class="fdetail-venues">
-          <div class="fv">
-            <div class="fv-name">Alamo South Lamar</div>
-            <div class="times">
-<a class="t" href="https://drafthouse.com/austin/show/advance-screening-dune-part-three-70mm-insider-screening" target="_blank" rel="noopener">9:40 PM</a>            </div>
-          </div>
-        </div>
-      </div>
-<div class="fdetail-venue-icons" aria-hidden="true"><img src="/s/logos/alamo.png?v=a6b1041d" alt=""></div>    </div>
-  </template>
-</li>
-    </ul>
-  </section>
-  <section class="psec" data-format="dolby">
-    <div class="psec-h"><span class="fmt-badge badge-dolby">Dolby</span></div>
-    <ul class="posters" style="grid-template-columns: repeat(1, var(--pw))">
-<li class="ptile" data-venues="AMC Barton Creek Square 14,AMC DINE-IN Tech Ridge 10" data-format="dolby" data-film="Dune: Part Three Insider Screenings">
-  <button class="ptile-btn" type="button" aria-haspopup="dialog">
-    <span class="ptile-poster">
-<img class="poster-logo" src="/s/logos/amc.png?v=a6b1041d" alt="" loading="lazy">      <span class="ptile-times">
-<span class="ptime">9:45 PM</span><span class="ptime">10:30 PM</span>      </span>
-    </span>
-    <span class="ptile-title">Dune: Part Three Insider Screenings</span>
-  </button>
-  <template class="ptile-detail">
-    <div class="fdetail">
-      <div class="fdetail-poster"><img class="poster-logo" src="/s/logos/amc.png?v=a6b1041d" alt=""></div>
-      <div class="fdetail-main">
-<span class="fdetail-badges"><span class="badge badge-dolby">Dolby</span><span class="aud-badge badge-atmos">Atmos</span></span>        <h3 class="fdetail-title">Dune: Part Three Insider Screenings</h3>
-        <div class="fdetail-venues">
-          <div class="fv">
-            <div class="fv-name">AMC Barton Creek Square 14</div>
-            <div class="times">
-<a class="t" href="https://www.amctheatres.com/movie-theatres/austin/amc-barton-creek-square-14/showtimes" target="_blank" rel="noopener">10:30 PM</a>            </div>
-          </div>
-          <div class="fv">
-            <div class="fv-name">AMC DINE-IN Tech Ridge 10</div>
-            <div class="times">
-<a class="t" href="https://www.amctheatres.com/movie-theatres/austin/amc-dine-in-tech-ridge-10/showtimes" target="_blank" rel="noopener">9:45 PM</a>            </div>
-          </div>
-        </div>
-      </div>
-<div class="fdetail-venue-icons" aria-hidden="true"><img src="/s/logos/amc.png?v=a6b1041d" alt=""></div>    </div>
-  </template>
-</li>
-    </ul>
-  </section>
-  <section class="psec" data-format="hdr">
-    <div class="psec-h"><span class="fmt-badge badge-hdr">4K Barco HDR</span></div>
-    <ul class="posters" style="grid-template-columns: repeat(2, var(--pw))">
-<li class="ptile" data-venues="Alamo Drafthouse" data-format="hdr" data-film="Dune: Part Three">
-  <button class="ptile-btn" type="button" aria-haspopup="dialog">
-    <span class="ptile-poster">
-<img src="https://image.tmdb.org/t/p/w500/glt0v4I89rMWstDNCaFXc5SNyO1.jpg" alt="Dune: Part Three" loading="lazy"><span class="ptile-event">Advance Screening</span>      <span class="ptile-times">
-<span class="ptime">9:45 PM</span>      </span>
-    </span>
-    <span class="ptile-title">Dune: Part Three <span class="yr">2026</span></span>
-  </button>
-  <template class="ptile-detail">
-    <div class="fdetail">
-      <div class="fdetail-poster"><img src="https://image.tmdb.org/t/p/w500/glt0v4I89rMWstDNCaFXc5SNyO1.jpg" alt=""></div>
-      <div class="fdetail-main">
-<span class="fdetail-badges"><span class="badge badge-hdr">4K Barco HDR</span><span class="aud-badge badge-atmos">Atmos</span></span>        <h3 class="fdetail-title">Dune: Part Three <span class="yr">2026</span> <span class="ev-label">Advance Screening</span></h3>
-<div class="fdetail-facts">2h 31m · Science Fiction · Denis Villeneuve</div><a class="film-lb" href="https://letterboxd.com/tmdb/1170608/" target="_blank" rel="noopener">Letterboxd ↗</a><p class="fdetail-event">When Denis Villeneuve hit the scene with PRISONERS, who could have known he’d eventually be whispering to sand worms and communing with the desert on the biggest cinematic scale imaginable? Nearly two decades after Paul Atreides (Timothée Chalamet) seized control of the Imperium, the bill for all that power has finally come due. Reunited with Chani and haunted by visions of collapse, Paul faces rebellion, betrayal, terrifying new enemies, and the unsettling possibility that we should have stopped rooting for…</p><p class="fdetail-syn">Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most.</p>        <div class="fdetail-venues">
-          <div class="fv">
-            <div class="fv-name">Alamo Mueller</div>
-            <div class="times">
-<a class="t" href="https://drafthouse.com/austin/show/advance-screening-dune-part-three-hdr-by-barco-insider-screening" target="_blank" rel="noopener">9:45 PM</a>            </div>
-          </div>
-        </div>
-      </div>
-<div class="fdetail-venue-icons" aria-hidden="true"><img src="/s/logos/alamo.png?v=a6b1041d" alt=""></div>    </div>
-  </template>
-</li>
-<li class="ptile" data-venues="Alamo Drafthouse" data-format="hdr" data-film="Project Hail Mary">
-  <button class="ptile-btn" type="button" aria-haspopup="dialog">
-    <span class="ptile-poster">
-<img src="https://image.tmdb.org/t/p/w500/iOb2fjXLbpJgyQXe46n1WtGCnaa.jpg" alt="Project Hail Mary" loading="lazy">      <span class="ptile-times">
-<span class="ptime">9:45 PM</span>      </span>
-    </span>
-    <span class="ptile-title">Project Hail Mary <span class="yr">2026</span></span>
-  </button>
-  <template class="ptile-detail">
-    <div class="fdetail">
-      <div class="fdetail-poster"><img src="https://image.tmdb.org/t/p/w500/iOb2fjXLbpJgyQXe46n1WtGCnaa.jpg" alt=""></div>
-      <div class="fdetail-main">
-<span class="fdetail-badges"><span class="badge badge-hdr">4K Barco HDR</span><span class="aud-badge badge-atmos">Atmos</span></span>        <h3 class="fdetail-title">Project Hail Mary <span class="yr">2026</span></h3>
-<div class="fdetail-facts">2h 37m · Science Fiction · Phil Lord</div><a class="film-lb" href="https://letterboxd.com/tmdb/687163/" target="_blank" rel="noopener">Letterboxd ↗</a><p class="fdetail-syn">Science teacher Ryland Grace wakes up on a spaceship light years from home with no recollection of who he is or how he got there. As his memory returns, he begins to uncover his mission: solve the riddle of the mysterious substance causing the sun to die out. He must call on his scientific knowledge and unorthodox ideas to save everything on Earth from extinction.</p>        <div class="fdetail-venues">
-          <div class="fv">
-            <div class="fv-name">Alamo Lakeline</div>
-            <div class="times">
-<a class="t" href="https://drafthouse.com/austin/show/project-hail-mary" target="_blank" rel="noopener">9:45 PM</a>            </div>
-          </div>
-        </div>
-      </div>
-<div class="fdetail-venue-icons" aria-hidden="true"><img src="/s/logos/alamo.png?v=a6b1041d" alt=""></div>    </div>
-  </template>
-</li>
-    </ul>
-  </section>
-  <section class="psec" data-format="more">
-    <div class="psec-h"><span class="fmt-badge badge-more">More Tonight</span></div>
-    <ul class="posters">
-<li class="ptile" data-venues="Violet Crown Cinema" data-format="more" data-film="Behemoth!">
-  <button class="ptile-btn" type="button" aria-haspopup="dialog">
-    <span class="ptile-poster">
-<img src="https://image.tmdb.org/t/p/w500/bcyGYWfcXr0GnXewaE5gkvYy1iQ.jpg" alt="Behemoth!" loading="lazy">      <span class="ptile-times">
-<span class="ptime">9:40 PM</span>      </span>
-    </span>
-    <span class="ptile-title">Behemoth! <span class="yr">2026</span></span>
-  </button>
-  <template class="ptile-detail">
-    <div class="fdetail">
-      <div class="fdetail-poster"><img src="https://image.tmdb.org/t/p/w500/bcyGYWfcXr0GnXewaE5gkvYy1iQ.jpg" alt=""></div>
-      <div class="fdetail-main">
-        <h3 class="fdetail-title">Behemoth! <span class="yr">2026</span></h3>
-<div class="fdetail-facts">2h 7m · Music · Tony Gilroy</div><a class="film-lb" href="https://letterboxd.com/tmdb/1452168/" target="_blank" rel="noopener">Letterboxd ↗</a><p class="fdetail-syn">Gifted cellist Alex Serian returns home to Los Angeles after 20 years on the road. Music, which has been the constant, all-consuming river of his life, begins to carry Alex on an adventure that will change him forever.</p>        <div class="fdetail-venues">
-          <div class="fv">
-            <div class="fv-name">Violet Crown Cinema</div>
-            <div class="times">
-<a class="t" href="https://austin.violetcrown.com/checkout/showing/behemoth/4492188/" target="_blank" rel="noopener">9:40 PM</a>            </div>
-          </div>
-        </div>
-      </div>
-<div class="fdetail-venue-icons" aria-hidden="true"><img src="/s/logos/violet-crown.png?v=a6b1041d" alt=""></div>    </div>
-  </template>
-</li>
-<li class="ptile" data-venues="Violet Crown Cinema" data-format="more" data-film="Digger">
-  <button class="ptile-btn" type="button" aria-haspopup="dialog">
-    <span class="ptile-poster">
-<img src="https://image.tmdb.org/t/p/w500/1ATXKrIPJyKNwnJ6lcG088Sa6zi.jpg" alt="Digger" loading="lazy">      <span class="ptile-times">
-<span class="ptime">9:55 PM</span>      </span>
-    </span>
-    <span class="ptile-title">Digger <span class="yr">2026</span></span>
-  </button>
-  <template class="ptile-detail">
-    <div class="fdetail">
-      <div class="fdetail-poster"><img src="https://image.tmdb.org/t/p/w500/1ATXKrIPJyKNwnJ6lcG088Sa6zi.jpg" alt=""></div>
-      <div class="fdetail-main">
-        <h3 class="fdetail-title">Digger <span class="yr">2026</span></h3>
-<div class="fdetail-facts">2h 9m · Comedy · Alejandro G. Iñárritu</div><a class="film-lb" href="https://letterboxd.com/tmdb/1248832/" target="_blank" rel="noopener">Letterboxd ↗</a><p class="fdetail-syn">The most powerful man in the world embarks on a frantic mission to prove he is humanity&#39;s savior before the disaster he&#39;s unleashed destroys everything.</p>        <div class="fdetail-venues">
-          <div class="fv">
-            <div class="fv-name">Violet Crown Cinema</div>
-            <div class="times">
-<a class="t" href="https://austin.violetcrown.com/checkout/showing/digger/4492199/" target="_blank" rel="noopener">9:55 PM</a>            </div>
-          </div>
-        </div>
-      </div>
-<div class="fdetail-venue-icons" aria-hidden="true"><img src="/s/logos/violet-crown.png?v=a6b1041d" alt=""></div>    </div>
-  </template>
-</li>
-<li class="ptile" data-venues="Violet Crown Cinema" data-format="more" data-film="Club Kid">
-  <button class="ptile-btn" type="button" aria-haspopup="dialog">
-    <span class="ptile-poster">
-<img src="https://image.tmdb.org/t/p/w500/o1qMU0ZB5XDX8IXJFFu3AkhOqjh.jpg" alt="Club Kid" loading="lazy">      <span class="ptile-times">
-<span class="ptime">10:10 PM</span>      </span>
-    </span>
-    <span class="ptile-title">Club Kid <span class="yr">2026</span></span>
-  </button>
-  <template class="ptile-detail">
-    <div class="fdetail">
-      <div class="fdetail-poster"><img src="https://image.tmdb.org/t/p/w500/o1qMU0ZB5XDX8IXJFFu3AkhOqjh.jpg" alt=""></div>
-      <div class="fdetail-main">
-        <h3 class="fdetail-title">Club Kid <span class="yr">2026</span></h3>
-<div class="fdetail-facts">2h 2m · Comedy · Jordan Firstman</div><a class="film-lb" href="https://letterboxd.com/tmdb/1585239/" target="_blank" rel="noopener">Letterboxd ↗</a><p class="fdetail-syn">A hard-partying New York City club promoter sees his whirlwind lifestyle upended by the arrival of the 10-year-old son he never knew he had.</p>        <div class="fdetail-venues">
-          <div class="fv">
-            <div class="fv-name">Violet Crown Cinema</div>
-            <div class="times">
-<a class="t" href="https://austin.violetcrown.com/checkout/showing/club-kid/4492193/" target="_blank" rel="noopener">10:10 PM</a>            </div>
-          </div>
-        </div>
-      </div>
-<div class="fdetail-venue-icons" aria-hidden="true"><img src="/s/logos/violet-crown.png?v=a6b1041d" alt=""></div>    </div>
-  </template>
-</li>
-<li class="ptile" data-venues="Alamo Drafthouse" data-format="more" data-film="Dune: Part Two">
-  <button class="ptile-btn" type="button" aria-haspopup="dialog">
-    <span class="ptile-poster">
-<img src="https://image.tmdb.org/t/p/w500/6izwz7rsy95ARzTR3poZ8H6c5pp.jpg" alt="Dune: Part Two" loading="lazy">      <span class="ptile-times">
-<span class="ptime">10:15 PM</span>      </span>
-    </span>
-    <span class="ptile-title">Dune: Part Two <span class="yr">2024</span></span>
-  </button>
-  <template class="ptile-detail">
-    <div class="fdetail">
-      <div class="fdetail-poster"><img src="https://image.tmdb.org/t/p/w500/6izwz7rsy95ARzTR3poZ8H6c5pp.jpg" alt=""></div>
-      <div class="fdetail-main">
-        <h3 class="fdetail-title">Dune: Part Two <span class="yr">2024</span></h3>
-<div class="fdetail-facts">2h 47m · Science Fiction · Denis Villeneuve</div><a class="film-lb" href="https://letterboxd.com/tmdb/693134/" target="_blank" rel="noopener">Letterboxd ↗</a><p class="fdetail-syn">Follow the mythic journey of Paul Atreides as he unites with Chani and the Fremen while on a path of revenge against the conspirators who destroyed his family. Facing a choice between the love of his life and the fate of the known universe, Paul endeavors to prevent a terrible future only he can foresee.</p>        <div class="fdetail-venues">
-          <div class="fv">
-            <div class="fv-name">Alamo Slaughter Lane</div>
-            <div class="times">
-<a class="t" href="https://drafthouse.com/austin/show/dune-part-two" target="_blank" rel="noopener">10:15 PM</a>            </div>
-          </div>
-        </div>
-      </div>
-<div class="fdetail-venue-icons" aria-hidden="true"><img src="/s/logos/alamo.png?v=a6b1041d" alt=""></div>    </div>
-  </template>
-</li>
-    </ul>
-  </section>
 </div>
 
     <div class="view view-time">
-  <section class="tslot">
-    <div class="tslot-h"><span class="tslot-time">9:40 PM</span></div>
-    <ul class="tslot-films">
-      <li class="tcard" data-format="other" data-venues="Violet Crown Cinema" data-film="Behemoth!">
-        <button class="tcard-btn" type="button" aria-haspopup="dialog">
-          <span class="tcard-poster">
-<img src="https://image.tmdb.org/t/p/w500/bcyGYWfcXr0GnXewaE5gkvYy1iQ.jpg" alt="" loading="lazy">          </span>
-          <span class="tcard-body">
-            <span class="tcard-title">Behemoth! <span class="yr">2026</span></span>
-            <span class="tcard-venue">Violet Crown Cinema</span>
-          </span>
-        </button>
-      </li>
-      <li class="tcard" data-format="70mm" data-venues="Alamo Drafthouse" data-film="Dune: Part Three">
-        <button class="tcard-btn" type="button" aria-haspopup="dialog">
-          <span class="tcard-poster">
-<img src="https://image.tmdb.org/t/p/w500/glt0v4I89rMWstDNCaFXc5SNyO1.jpg" alt="" loading="lazy">          </span>
-          <span class="tcard-body">
-            <span class="tcard-title">Dune: Part Three <span class="yr">2026</span> <span class="badge badge-70mm tcard-badge">70mm</span></span>
-            <span class="tcard-venue">Alamo South Lamar</span>
-<span class="tcard-event">Advance Screening</span>          </span>
-        </button>
-      </li>
-    </ul>
-  </section>
-  <section class="tslot">
-    <div class="tslot-h"><span class="tslot-time">9:45 PM</span></div>
-    <ul class="tslot-films">
-      <li class="tcard" data-format="hdr" data-venues="Alamo Drafthouse" data-film="Dune: Part Three">
-        <button class="tcard-btn" type="button" aria-haspopup="dialog">
-          <span class="tcard-poster">
-<img src="https://image.tmdb.org/t/p/w500/glt0v4I89rMWstDNCaFXc5SNyO1.jpg" alt="" loading="lazy">          </span>
-          <span class="tcard-body">
-            <span class="tcard-title">Dune: Part Three <span class="yr">2026</span> <span class="badge badge-hdr tcard-badge">4K Barco HDR</span> <span class="aud-badge badge-atmos">Atmos</span></span>
-            <span class="tcard-venue">Alamo Mueller</span>
-<span class="tcard-event">Advance Screening</span>          </span>
-        </button>
-      </li>
-      <li class="tcard" data-format="dolby" data-venues="AMC DINE-IN Tech Ridge 10" data-film="Dune: Part Three Insider Screenings">
-        <button class="tcard-btn" type="button" aria-haspopup="dialog">
-          <span class="tcard-poster">
-<img class="poster-logo" src="/s/logos/amc.png?v=a6b1041d" alt="" loading="lazy">          </span>
-          <span class="tcard-body">
-            <span class="tcard-title">Dune: Part Three Insider Screenings <span class="badge badge-dolby tcard-badge">Dolby</span> <span class="aud-badge badge-atmos">Atmos</span></span>
-            <span class="tcard-venue">AMC DINE-IN Tech Ridge 10</span>
-          </span>
-        </button>
-      </li>
-      <li class="tcard" data-format="hdr" data-venues="Alamo Drafthouse" data-film="Project Hail Mary">
-        <button class="tcard-btn" type="button" aria-haspopup="dialog">
-          <span class="tcard-poster">
-<img src="https://image.tmdb.org/t/p/w500/iOb2fjXLbpJgyQXe46n1WtGCnaa.jpg" alt="" loading="lazy">          </span>
-          <span class="tcard-body">
-            <span class="tcard-title">Project Hail Mary <span class="yr">2026</span> <span class="badge badge-hdr tcard-badge">4K Barco HDR</span> <span class="aud-badge badge-atmos">Atmos</span></span>
-            <span class="tcard-venue">Alamo Lakeline</span>
-          </span>
-        </button>
-      </li>
-    </ul>
-  </section>
-  <section class="tslot">
-    <div class="tslot-h"><span class="tslot-time">9:55 PM</span></div>
-    <ul class="tslot-films">
-      <li class="tcard" data-format="other" data-venues="Violet Crown Cinema" data-film="Digger">
-        <button class="tcard-btn" type="button" aria-haspopup="dialog">
-          <span class="tcard-poster">
-<img src="https://image.tmdb.org/t/p/w500/1ATXKrIPJyKNwnJ6lcG088Sa6zi.jpg" alt="" loading="lazy">          </span>
-          <span class="tcard-body">
-            <span class="tcard-title">Digger <span class="yr">2026</span></span>
-            <span class="tcard-venue">Violet Crown Cinema</span>
-          </span>
-        </button>
-      </li>
-    </ul>
-  </section>
-  <section class="tslot">
-    <div class="tslot-h"><span class="tslot-time">10:00 PM</span></div>
-    <ul class="tslot-films">
-      <li class="tcard" data-format="70mm" data-venues="Cinemark Dallas XD and IMAX" data-film="Dune: Part Three Insider Screenings in IMAX 70MM">
-        <button class="tcard-btn" type="button" aria-haspopup="dialog">
-          <span class="tcard-poster">
-<img class="poster-logo" src="/s/logos/cinemark.png?v=a6b1041d" alt="" loading="lazy">          </span>
-          <span class="tcard-body">
-            <span class="tcard-title">Dune: Part Three Insider Screenings in IMAX 70MM <span class="badge badge-70mm tcard-badge">70mm</span></span>
-            <span class="tcard-venue">Cinemark Dallas XD and IMAX <span class="fv-loc">· Dallas</span></span>
-          </span>
-        </button>
-      </li>
-    </ul>
-  </section>
-  <section class="tslot">
-    <div class="tslot-h"><span class="tslot-time">10:10 PM</span></div>
-    <ul class="tslot-films">
-      <li class="tcard" data-format="other" data-venues="Violet Crown Cinema" data-film="Club Kid">
-        <button class="tcard-btn" type="button" aria-haspopup="dialog">
-          <span class="tcard-poster">
-<img src="https://image.tmdb.org/t/p/w500/o1qMU0ZB5XDX8IXJFFu3AkhOqjh.jpg" alt="" loading="lazy">          </span>
-          <span class="tcard-body">
-            <span class="tcard-title">Club Kid <span class="yr">2026</span></span>
-            <span class="tcard-venue">Violet Crown Cinema</span>
-          </span>
-        </button>
-      </li>
-    </ul>
-  </section>
-  <section class="tslot">
-    <div class="tslot-h"><span class="tslot-time">10:15 PM</span></div>
-    <ul class="tslot-films">
-      <li class="tcard" data-format="other" data-venues="Alamo Drafthouse" data-film="Dune: Part Two">
-        <button class="tcard-btn" type="button" aria-haspopup="dialog">
-          <span class="tcard-poster">
-<img src="https://image.tmdb.org/t/p/w500/6izwz7rsy95ARzTR3poZ8H6c5pp.jpg" alt="" loading="lazy">          </span>
-          <span class="tcard-body">
-            <span class="tcard-title">Dune: Part Two <span class="yr">2024</span></span>
-            <span class="tcard-venue">Alamo Slaughter Lane</span>
-          </span>
-        </button>
-      </li>
-    </ul>
-  </section>
-  <section class="tslot">
-    <div class="tslot-h"><span class="tslot-time">10:30 PM</span></div>
-    <ul class="tslot-films">
-      <li class="tcard" data-format="dolby" data-venues="AMC Barton Creek Square 14" data-film="Dune: Part Three Insider Screenings">
-        <button class="tcard-btn" type="button" aria-haspopup="dialog">
-          <span class="tcard-poster">
-<img class="poster-logo" src="/s/logos/amc.png?v=a6b1041d" alt="" loading="lazy">          </span>
-          <span class="tcard-body">
-            <span class="tcard-title">Dune: Part Three Insider Screenings <span class="badge badge-dolby tcard-badge">Dolby</span> <span class="aud-badge badge-atmos">Atmos</span></span>
-            <span class="tcard-venue">AMC Barton Creek Square 14</span>
-          </span>
-        </button>
-      </li>
-    </ul>
-  </section>
 </div>
 
   </div>
-  <div class="dayviews" data-iso="2026-12-17" hidden>
+  <div class="dayviews" data-iso="2026-12-17">
     <div class="view view-format">
   <section class="psec" data-format="70mm">
     <div class="psec-h"><span class="fmt-badge badge-70mm">70mm</span></div>
@@ -9806,7 +9430,7 @@
   </footer>
 
   <script src="/s/app.js?v=a6b1041d" defer></script>
-<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "ScreeningEvent", "name": "Dune: Part Three", "startDate": "2026-12-16T21:40:00-06:00", "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "workPresented": {"@type": "Movie", "name": "Dune: Part Three", "dateCreated": "2026", "sameAs": "https://letterboxd.com/tmdb/1170608/"}, "location": {"@type": "MovieTheater", "name": "Alamo Drafthouse", "address": {"@type": "PostalAddress", "addressLocality": "Austin", "addressCountry": "US", "addressRegion": "TX (multiple locations)"}}, "offers": {"@type": "Offer", "url": "https://drafthouse.com/austin/show/advance-screening-dune-part-three-70mm-insider-screening", "availability": "https://schema.org/InStock"}, "videoFormat": "70mm", "url": "https://cinemaxxing.co/"}, {"@context": "https://schema.org", "@type": "ScreeningEvent", "name": "Dune: Part Three Insider Screenings in IMAX 70MM", "startDate": "2026-12-16T22:00:00-06:00", "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "workPresented": {"@type": "Movie", "name": "Dune: Part Three Insider Screenings in IMAX 70MM"}, "location": {"@type": "MovieTheater", "name": "Cinemark Dallas XD and IMAX", "address": {"@type": "PostalAddress", "addressLocality": "Dallas", "addressCountry": "US", "addressRegion": "TX"}}, "offers": {"@type": "Offer", "url": "https://www.cinemark.com/TicketSeatMap/?TheaterId=207&ShowtimeId=656871&CinemarkMovieId=112487&Showtime=2026-12-16T22:00:00", "availability": "https://schema.org/InStock"}, "videoFormat": "70mm", "url": "https://cinemaxxing.co/"}, {"@context": "https://schema.org", "@type": "ScreeningEvent", "name": "Dune: Part Three Insider Screenings", "startDate": "2026-12-16T21:45:00-06:00", "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "workPresented": {"@type": "Movie", "name": "Dune: Part Three Insider Screenings"}, "location": {"@type": "MovieTheater", "name": "AMC DINE-IN Tech Ridge 10", "address": {"@type": "PostalAddress", "addressLocality": "Austin", "addressCountry": "US", "addressRegion": "TX"}}, "offers": {"@type": "Offer", "url": "https://www.amctheatres.com/movie-theatres/austin/amc-dine-in-tech-ridge-10/showtimes", "availability": "https://schema.org/InStock"}, "videoFormat": "Dolby", "url": "https://cinemaxxing.co/"}, {"@context": "https://schema.org", "@type": "ScreeningEvent", "name": "Dune: Part Three Insider Screenings", "startDate": "2026-12-16T22:30:00-06:00", "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "workPresented": {"@type": "Movie", "name": "Dune: Part Three Insider Screenings"}, "location": {"@type": "MovieTheater", "name": "AMC Barton Creek Square 14", "address": {"@type": "PostalAddress", "addressLocality": "Austin", "addressCountry": "US", "addressRegion": "TX"}}, "offers": {"@type": "Offer", "url": "https://www.amctheatres.com/movie-theatres/austin/amc-barton-creek-square-14/showtimes", "availability": "https://schema.org/InStock"}, "videoFormat": "Dolby", "url": "https://cinemaxxing.co/"}, {"@context": "https://schema.org", "@type": "ScreeningEvent", "name": "Dune: Part Three", "startDate": "2026-12-16T21:45:00-06:00", "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "workPresented": {"@type": "Movie", "name": "Dune: Part Three", "dateCreated": "2026", "sameAs": "https://letterboxd.com/tmdb/1170608/"}, "location": {"@type": "MovieTheater", "name": "Alamo Drafthouse", "address": {"@type": "PostalAddress", "addressLocality": "Austin", "addressCountry": "US", "addressRegion": "TX (multiple locations)"}}, "offers": {"@type": "Offer", "url": "https://drafthouse.com/austin/show/advance-screening-dune-part-three-hdr-by-barco-insider-screening", "availability": "https://schema.org/InStock"}, "videoFormat": "4K Barco HDR", "url": "https://cinemaxxing.co/"}, {"@context": "https://schema.org", "@type": "ScreeningEvent", "name": "Project Hail Mary", "startDate": "2026-12-16T21:45:00-06:00", "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "workPresented": {"@type": "Movie", "name": "Project Hail Mary", "dateCreated": "2026", "sameAs": "https://letterboxd.com/tmdb/687163/"}, "location": {"@type": "MovieTheater", "name": "Alamo Drafthouse", "address": {"@type": "PostalAddress", "addressLocality": "Austin", "addressCountry": "US", "addressRegion": "TX (multiple locations)"}}, "offers": {"@type": "Offer", "url": "https://drafthouse.com/austin/show/project-hail-mary", "availability": "https://schema.org/InStock"}, "videoFormat": "4K Barco HDR", "url": "https://cinemaxxing.co/"}, {"@context": "https://schema.org", "@type": "ScreeningEvent", "name": "Behemoth!", "startDate": "2026-12-16T21:40:00-06:00", "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "workPresented": {"@type": "Movie", "name": "Behemoth!", "dateCreated": "2026", "sameAs": "https://letterboxd.com/tmdb/1452168/"}, "location": {"@type": "MovieTheater", "name": "Violet Crown Cinema", "address": {"@type": "PostalAddress", "addressLocality": "Austin", "addressCountry": "US", "addressRegion": "TX"}}, "offers": {"@type": "Offer", "url": "https://austin.violetcrown.com/checkout/showing/behemoth/4492188/", "availability": "https://schema.org/InStock"}, "url": "https://cinemaxxing.co/"}, {"@context": "https://schema.org", "@type": "ScreeningEvent", "name": "Digger", "startDate": "2026-12-16T21:55:00-06:00", "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "workPresented": {"@type": "Movie", "name": "Digger", "dateCreated": "2026", "sameAs": "https://letterboxd.com/tmdb/1248832/"}, "location": {"@type": "MovieTheater", "name": "Violet Crown Cinema", "address": {"@type": "PostalAddress", "addressLocality": "Austin", "addressCountry": "US", "addressRegion": "TX"}}, "offers": {"@type": "Offer", "url": "https://austin.violetcrown.com/checkout/showing/digger/4492199/", "availability": "https://schema.org/InStock"}, "url": "https://cinemaxxing.co/"}, {"@context": "https://schema.org", "@type": "ScreeningEvent", "name": "Club Kid", "startDate": "2026-12-16T22:10:00-06:00", "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "workPresented": {"@type": "Movie", "name": "Club Kid", "dateCreated": "2026", "sameAs": "https://letterboxd.com/tmdb/1585239/"}, "location": {"@type": "MovieTheater", "name": "Violet Crown Cinema", "address": {"@type": "PostalAddress", "addressLocality": "Austin", "addressCountry": "US", "addressRegion": "TX"}}, "offers": {"@type": "Offer", "url": "https://austin.violetcrown.com/checkout/showing/club-kid/4492193/", "availability": "https://schema.org/InStock"}, "url": "https://cinemaxxing.co/"}]</script>  <div id="glass-wrapper"></div>
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "ScreeningEvent", "name": "Dune: Part Three", "startDate": "2026-12-17T02:45:00-06:00", "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "workPresented": {"@type": "Movie", "name": "Dune: Part Three", "dateCreated": "2026", "sameAs": "https://letterboxd.com/tmdb/1170608/"}, "location": {"@type": "MovieTheater", "name": "Cinemark Dallas XD and IMAX", "address": {"@type": "PostalAddress", "addressLocality": "Dallas", "addressCountry": "US", "addressRegion": "TX"}}, "offers": {"@type": "Offer", "url": "https://www.cinemark.com/TicketSeatMap/?TheaterId=207&ShowtimeId=644487&CinemarkMovieId=109913&Showtime=2026-12-18T02:45:00", "availability": "https://schema.org/InStock"}, "videoFormat": "70mm", "url": "https://cinemaxxing.co/"}, {"@context": "https://schema.org", "@type": "ScreeningEvent", "name": "Dune: Part Three", "startDate": "2026-12-17T15:15:00-06:00", "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "workPresented": {"@type": "Movie", "name": "Dune: Part Three", "dateCreated": "2026", "sameAs": "https://letterboxd.com/tmdb/1170608/"}, "location": {"@type": "MovieTheater", "name": "Cinemark Dallas XD and IMAX", "address": {"@type": "PostalAddress", "addressLocality": "Dallas", "addressCountry": "US", "addressRegion": "TX"}}, "offers": {"@type": "Offer", "url": "https://www.cinemark.com/TicketSeatMap/?TheaterId=207&ShowtimeId=644487&CinemarkMovieId=109913&Showtime=2026-12-18T02:45:00", "availability": "https://schema.org/InStock"}, "videoFormat": "70mm", "url": "https://cinemaxxing.co/"}, {"@context": "https://schema.org", "@type": "ScreeningEvent", "name": "Dune: Part Three", "startDate": "2026-12-17T19:00:00-06:00", "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "workPresented": {"@type": "Movie", "name": "Dune: Part Three", "dateCreated": "2026", "sameAs": "https://letterboxd.com/tmdb/1170608/"}, "location": {"@type": "MovieTheater", "name": "Cinemark Dallas XD and IMAX", "address": {"@type": "PostalAddress", "addressLocality": "Dallas", "addressCountry": "US", "addressRegion": "TX"}}, "offers": {"@type": "Offer", "url": "https://www.cinemark.com/TicketSeatMap/?TheaterId=207&ShowtimeId=644487&CinemarkMovieId=109913&Showtime=2026-12-18T02:45:00", "availability": "https://schema.org/InStock"}, "videoFormat": "70mm", "url": "https://cinemaxxing.co/"}, {"@context": "https://schema.org", "@type": "ScreeningEvent", "name": "Dune: Part Three", "startDate": "2026-12-17T23:00:00-06:00", "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "workPresented": {"@type": "Movie", "name": "Dune: Part Three", "dateCreated": "2026", "sameAs": "https://letterboxd.com/tmdb/1170608/"}, "location": {"@type": "MovieTheater", "name": "Cinemark Dallas XD and IMAX", "address": {"@type": "PostalAddress", "addressLocality": "Dallas", "addressCountry": "US", "addressRegion": "TX"}}, "offers": {"@type": "Offer", "url": "https://www.cinemark.com/TicketSeatMap/?TheaterId=207&ShowtimeId=644487&CinemarkMovieId=109913&Showtime=2026-12-18T02:45:00", "availability": "https://schema.org/InStock"}, "videoFormat": "70mm", "url": "https://cinemaxxing.co/"}, {"@context": "https://schema.org", "@type": "ScreeningEvent", "name": "The Odyssey IMAX 70MM", "startDate": "2026-12-17T07:45:00-06:00", "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "workPresented": {"@type": "Movie", "name": "The Odyssey IMAX 70MM", "dateCreated": "2026", "sameAs": "https://letterboxd.com/tmdb/1368337/"}, "location": {"@type": "MovieTheater", "name": "Cinemark Dallas XD and IMAX", "address": {"@type": "PostalAddress", "addressLocality": "Dallas", "addressCountry": "US", "addressRegion": "TX"}}, "offers": {"@type": "Offer", "url": "https://www.cinemark.com/TicketSeatMap/?TheaterId=207&ShowtimeId=657664&CinemarkMovieId=104867&Showtime=2026-12-17T11:30:00", "availability": "https://schema.org/InStock"}, "videoFormat": "70mm", "url": "https://cinemaxxing.co/"}, {"@context": "https://schema.org", "@type": "ScreeningEvent", "name": "The Odyssey IMAX 70MM", "startDate": "2026-12-17T11:30:00-06:00", "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "workPresented": {"@type": "Movie", "name": "The Odyssey IMAX 70MM", "dateCreated": "2026", "sameAs": "https://letterboxd.com/tmdb/1368337/"}, "location": {"@type": "MovieTheater", "name": "Cinemark Dallas XD and IMAX", "address": {"@type": "PostalAddress", "addressLocality": "Dallas", "addressCountry": "US", "addressRegion": "TX"}}, "offers": {"@type": "Offer", "url": "https://www.cinemark.com/TicketSeatMap/?TheaterId=207&ShowtimeId=657664&CinemarkMovieId=104867&Showtime=2026-12-17T11:30:00", "availability": "https://schema.org/InStock"}, "videoFormat": "70mm", "url": "https://cinemaxxing.co/"}, {"@context": "https://schema.org", "@type": "ScreeningEvent", "name": "Dune: Part Three", "startDate": "2026-12-17T14:00:00-06:00", "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "workPresented": {"@type": "Movie", "name": "Dune: Part Three", "dateCreated": "2026", "sameAs": "https://letterboxd.com/tmdb/1170608/"}, "location": {"@type": "MovieTheater", "name": "AMC Rivercenter 11 with Alamo IMAX", "address": {"@type": "PostalAddress", "addressLocality": "San Antonio", "addressCountry": "US", "addressRegion": "TX"}}, "offers": {"@type": "Offer", "url": "https://www.amctheatres.com/movie-theatres/san-antonio/amc-rivercenter-11-with-alamo-imax/showtimes", "availability": "https://schema.org/InStock"}, "videoFormat": "70mm", "url": "https://cinemaxxing.co/"}, {"@context": "https://schema.org", "@type": "ScreeningEvent", "name": "Dune: Part Three", "startDate": "2026-12-17T17:15:00-06:00", "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "workPresented": {"@type": "Movie", "name": "Dune: Part Three", "dateCreated": "2026", "sameAs": "https://letterboxd.com/tmdb/1170608/"}, "location": {"@type": "MovieTheater", "name": "AMC Rivercenter 11 with Alamo IMAX", "address": {"@type": "PostalAddress", "addressLocality": "San Antonio", "addressCountry": "US", "addressRegion": "TX"}}, "offers": {"@type": "Offer", "url": "https://www.amctheatres.com/movie-theatres/san-antonio/amc-rivercenter-11-with-alamo-imax/showtimes", "availability": "https://schema.org/InStock"}, "videoFormat": "70mm", "url": "https://cinemaxxing.co/"}, {"@context": "https://schema.org", "@type": "ScreeningEvent", "name": "Dune: Part Three", "startDate": "2026-12-17T20:30:00-06:00", "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "workPresented": {"@type": "Movie", "name": "Dune: Part Three", "dateCreated": "2026", "sameAs": "https://letterboxd.com/tmdb/1170608/"}, "location": {"@type": "MovieTheater", "name": "AMC Rivercenter 11 with Alamo IMAX", "address": {"@type": "PostalAddress", "addressLocality": "San Antonio", "addressCountry": "US", "addressRegion": "TX"}}, "offers": {"@type": "Offer", "url": "https://www.amctheatres.com/movie-theatres/san-antonio/amc-rivercenter-11-with-alamo-imax/showtimes", "availability": "https://schema.org/InStock"}, "videoFormat": "70mm", "url": "https://cinemaxxing.co/"}, {"@context": "https://schema.org", "@type": "ScreeningEvent", "name": "Dune: Part Three", "startDate": "2026-12-17T23:50:00-06:00", "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "workPresented": {"@type": "Movie", "name": "Dune: Part Three", "dateCreated": "2026", "sameAs": "https://letterboxd.com/tmdb/1170608/"}, "location": {"@type": "MovieTheater", "name": "AMC Rivercenter 11 with Alamo IMAX", "address": {"@type": "PostalAddress", "addressLocality": "San Antonio", "addressCountry": "US", "addressRegion": "TX"}}, "offers": {"@type": "Offer", "url": "https://www.amctheatres.com/movie-theatres/san-antonio/amc-rivercenter-11-with-alamo-imax/showtimes", "availability": "https://schema.org/InStock"}, "videoFormat": "70mm", "url": "https://cinemaxxing.co/"}, {"@context": "https://schema.org", "@type": "ScreeningEvent", "name": "Dune: Part Three", "startDate": "2026-12-17T18:15:00-06:00", "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "workPresented": {"@type": "Movie", "name": "Dune: Part Three", "dateCreated": "2026", "sameAs": "https://letterboxd.com/tmdb/1170608/"}, "location": {"@type": "MovieTheater", "name": "Alamo Drafthouse", "address": {"@type": "PostalAddress", "addressLocality": "Austin", "addressCountry": "US", "addressRegion": "TX (multiple locations)"}}, "offers": {"@type": "Offer", "url": "https://drafthouse.com/austin/show/dune-part-three", "availability": "https://schema.org/InStock"}, "videoFormat": "70mm", "url": "https://cinemaxxing.co/"}, {"@context": "https://schema.org", "@type": "ScreeningEvent", "name": "Dune: Part Three", "startDate": "2026-12-17T22:00:00-06:00", "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "workPresented": {"@type": "Movie", "name": "Dune: Part Three", "dateCreated": "2026", "sameAs": "https://letterboxd.com/tmdb/1170608/"}, "location": {"@type": "MovieTheater", "name": "Alamo Drafthouse", "address": {"@type": "PostalAddress", "addressLocality": "Austin", "addressCountry": "US", "addressRegion": "TX (multiple locations)"}}, "offers": {"@type": "Offer", "url": "https://drafthouse.com/austin/show/dune-part-three", "availability": "https://schema.org/InStock"}, "videoFormat": "70mm", "url": "https://cinemaxxing.co/"}, {"@context": "https://schema.org", "@type": "ScreeningEvent", "name": "Avengers: Doomsday", "startDate": "2026-12-17T00:00:00-06:00", "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "workPresented": {"@type": "Movie", "name": "Avengers: Doomsday", "dateCreated": "2026", "sameAs": "https://letterboxd.com/tmdb/1003596/"}, "location": {"@type": "MovieTheater", "name": "AMC DINE-IN Tech Ridge 10", "address": {"@type": "PostalAddress", "addressLocality": "Austin", "addressCountry": "US", "addressRegion": "TX"}}, "offers": {"@type": "Offer", "url": "https://www.amctheatres.com/movie-theatres/austin/amc-dine-in-tech-ridge-10/showtimes", "availability": "https://schema.org/InStock"}, "videoFormat": "Dolby", "url": "https://cinemaxxing.co/"}, {"@context": "https://schema.org", "@type": "ScreeningEvent", "name": "Avengers: Doomsday", "startDate": "2026-12-17T13:00:00-06:00", "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "workPresented": {"@type": "Movie", "name": "Avengers: Doomsday", "dateCreated": "2026", "sameAs": "https://letterboxd.com/tmdb/1003596/"}, "location": {"@type": "MovieTheater", "name": "AMC DINE-IN Tech Ridge 10", "address": {"@type": "PostalAddress", "addressLocality": "Austin", "addressCountry": "US", "addressRegion": "TX"}}, "offers": {"@type": "Offer", "url": "https://www.amctheatres.com/movie-theatres/austin/amc-dine-in-tech-ridge-10/showtimes", "availability": "https://schema.org/InStock"}, "videoFormat": "Dolby", "url": "https://cinemaxxing.co/"}, {"@context": "https://schema.org", "@type": "ScreeningEvent", "name": "Avengers: Doomsday", "startDate": "2026-12-17T20:00:00-06:00", "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "workPresented": {"@type": "Movie", "name": "Avengers: Doomsday", "dateCreated": "2026", "sameAs": "https://letterboxd.com/tmdb/1003596/"}, "location": {"@type": "MovieTheater", "name": "AMC DINE-IN Tech Ridge 10", "address": {"@type": "PostalAddress", "addressLocality": "Austin", "addressCountry": "US", "addressRegion": "TX"}}, "offers": {"@type": "Offer", "url": "https://www.amctheatres.com/movie-theatres/austin/amc-dine-in-tech-ridge-10/showtimes", "availability": "https://schema.org/InStock"}, "videoFormat": "Dolby", "url": "https://cinemaxxing.co/"}, {"@context": "https://schema.org", "@type": "ScreeningEvent", "name": "Avengers: Doomsday", "startDate": "2026-12-17T03:00:00-06:00", "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "workPresented": {"@type": "Movie", "name": "Avengers: Doomsday", "dateCreated": "2026", "sameAs": "https://letterboxd.com/tmdb/1003596/"}, "location": {"@type": "MovieTheater", "name": "AMC Barton Creek Square 14", "address": {"@type": "PostalAddress", "addressLocality": "Austin", "addressCountry": "US", "addressRegion": "TX"}}, "offers": {"@type": "Offer", "url": "https://www.amctheatres.com/movie-theatres/austin/amc-barton-creek-square-14/showtimes", "availability": "https://schema.org/InStock"}, "videoFormat": "Dolby", "url": "https://cinemaxxing.co/"}, {"@context": "https://schema.org", "@type": "ScreeningEvent", "name": "Avengers: Doomsday", "startDate": "2026-12-17T13:00:00-06:00", "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "workPresented": {"@type": "Movie", "name": "Avengers: Doomsday", "dateCreated": "2026", "sameAs": "https://letterboxd.com/tmdb/1003596/"}, "location": {"@type": "MovieTheater", "name": "AMC Barton Creek Square 14", "address": {"@type": "PostalAddress", "addressLocality": "Austin", "addressCountry": "US", "addressRegion": "TX"}}, "offers": {"@type": "Offer", "url": "https://www.amctheatres.com/movie-theatres/austin/amc-barton-creek-square-14/showtimes", "availability": "https://schema.org/InStock"}, "videoFormat": "Dolby", "url": "https://cinemaxxing.co/"}, {"@context": "https://schema.org", "@type": "ScreeningEvent", "name": "Avengers: Doomsday", "startDate": "2026-12-17T16:40:00-06:00", "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "workPresented": {"@type": "Movie", "name": "Avengers: Doomsday", "dateCreated": "2026", "sameAs": "https://letterboxd.com/tmdb/1003596/"}, "location": {"@type": "MovieTheater", "name": "AMC Barton Creek Square 14", "address": {"@type": "PostalAddress", "addressLocality": "Austin", "addressCountry": "US", "addressRegion": "TX"}}, "offers": {"@type": "Offer", "url": "https://www.amctheatres.com/movie-theatres/austin/amc-barton-creek-square-14/showtimes", "availability": "https://schema.org/InStock"}, "videoFormat": "Dolby", "url": "https://cinemaxxing.co/"}, {"@context": "https://schema.org", "@type": "ScreeningEvent", "name": "Avengers: Doomsday", "startDate": "2026-12-17T20:05:00-06:00", "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "workPresented": {"@type": "Movie", "name": "Avengers: Doomsday", "dateCreated": "2026", "sameAs": "https://letterboxd.com/tmdb/1003596/"}, "location": {"@type": "MovieTheater", "name": "AMC Barton Creek Square 14", "address": {"@type": "PostalAddress", "addressLocality": "Austin", "addressCountry": "US", "addressRegion": "TX"}}, "offers": {"@type": "Offer", "url": "https://www.amctheatres.com/movie-theatres/austin/amc-barton-creek-square-14/showtimes", "availability": "https://schema.org/InStock"}, "videoFormat": "Dolby", "url": "https://cinemaxxing.co/"}, {"@context": "https://schema.org", "@type": "ScreeningEvent", "name": "Avengers: Doomsday", "startDate": "2026-12-17T23:30:00-06:00", "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "workPresented": {"@type": "Movie", "name": "Avengers: Doomsday", "dateCreated": "2026", "sameAs": "https://letterboxd.com/tmdb/1003596/"}, "location": {"@type": "MovieTheater", "name": "AMC Barton Creek Square 14", "address": {"@type": "PostalAddress", "addressLocality": "Austin", "addressCountry": "US", "addressRegion": "TX"}}, "offers": {"@type": "Offer", "url": "https://www.amctheatres.com/movie-theatres/austin/amc-barton-creek-square-14/showtimes", "availability": "https://schema.org/InStock"}, "videoFormat": "Dolby", "url": "https://cinemaxxing.co/"}, {"@context": "https://schema.org", "@type": "ScreeningEvent", "name": "Dune: Part Three", "startDate": "2026-12-17T16:30:00-06:00", "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "workPresented": {"@type": "Movie", "name": "Dune: Part Three", "dateCreated": "2026", "sameAs": "https://letterboxd.com/tmdb/1170608/"}, "location": {"@type": "MovieTheater", "name": "AMC DINE-IN Tech Ridge 10", "address": {"@type": "PostalAddress", "addressLocality": "Austin", "addressCountry": "US", "addressRegion": "TX"}}, "offers": {"@type": "Offer", "url": "https://www.amctheatres.com/movie-theatres/austin/amc-dine-in-tech-ridge-10/showtimes", "availability": "https://schema.org/InStock"}, "videoFormat": "Dolby", "url": "https://cinemaxxing.co/"}, {"@context": "https://schema.org", "@type": "ScreeningEvent", "name": "Avengers: Doomsday", "startDate": "2026-12-17T13:00:00-06:00", "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "workPresented": {"@type": "Movie", "name": "Avengers: Doomsday", "dateCreated": "2026", "sameAs": "https://letterboxd.com/tmdb/1003596/"}, "location": {"@type": "MovieTheater", "name": "Alamo Drafthouse", "address": {"@type": "PostalAddress", "addressLocality": "Austin", "addressCountry": "US", "addressRegion": "TX (multiple locations)"}}, "offers": {"@type": "Offer", "url": "https://drafthouse.com/austin/show/avengers-doomsday", "availability": "https://schema.org/InStock"}, "videoFormat": "4K Barco HDR", "url": "https://cinemaxxing.co/"}, {"@context": "https://schema.org", "@type": "ScreeningEvent", "name": "Avengers: Doomsday", "startDate": "2026-12-17T17:00:00-06:00", "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "workPresented": {"@type": "Movie", "name": "Avengers: Doomsday", "dateCreated": "2026", "sameAs": "https://letterboxd.com/tmdb/1003596/"}, "location": {"@type": "MovieTheater", "name": "Alamo Drafthouse", "address": {"@type": "PostalAddress", "addressLocality": "Austin", "addressCountry": "US", "addressRegion": "TX (multiple locations)"}}, "offers": {"@type": "Offer", "url": "https://drafthouse.com/austin/show/avengers-doomsday", "availability": "https://schema.org/InStock"}, "videoFormat": "4K Barco HDR", "url": "https://cinemaxxing.co/"}, {"@context": "https://schema.org", "@type": "ScreeningEvent", "name": "Avengers: Doomsday", "startDate": "2026-12-17T20:40:00-06:00", "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "workPresented": {"@type": "Movie", "name": "Avengers: Doomsday", "dateCreated": "2026", "sameAs": "https://letterboxd.com/tmdb/1003596/"}, "location": {"@type": "MovieTheater", "name": "Alamo Drafthouse", "address": {"@type": "PostalAddress", "addressLocality": "Austin", "addressCountry": "US", "addressRegion": "TX (multiple locations)"}}, "offers": {"@type": "Offer", "url": "https://drafthouse.com/austin/show/avengers-doomsday", "availability": "https://schema.org/SoldOut"}, "videoFormat": "4K Barco HDR", "url": "https://cinemaxxing.co/"}, {"@context": "https://schema.org", "@type": "ScreeningEvent", "name": "Avengers: Doomsday", "startDate": "2026-12-17T20:45:00-06:00", "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "workPresented": {"@type": "Movie", "name": "Avengers: Doomsday", "dateCreated": "2026", "sameAs": "https://letterboxd.com/tmdb/1003596/"}, "location": {"@type": "MovieTheater", "name": "Alamo Drafthouse", "address": {"@type": "PostalAddress", "addressLocality": "Austin", "addressCountry": "US", "addressRegion": "TX (multiple locations)"}}, "offers": {"@type": "Offer", "url": "https://drafthouse.com/austin/show/avengers-doomsday", "availability": "https://schema.org/InStock"}, "videoFormat": "4K Barco HDR", "url": "https://cinemaxxing.co/"}, {"@context": "https://schema.org", "@type": "ScreeningEvent", "name": "Avengers: Doomsday", "startDate": "2026-12-17T21:00:00-06:00", "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "workPresented": {"@type": "Movie", "name": "Avengers: Doomsday", "dateCreated": "2026", "sameAs": "https://letterboxd.com/tmdb/1003596/"}, "location": {"@type": "MovieTheater", "name": "Alamo Drafthouse", "address": {"@type": "PostalAddress", "addressLocality": "Austin", "addressCountry": "US", "addressRegion": "TX (multiple locations)"}}, "offers": {"@type": "Offer", "url": "https://drafthouse.com/austin/show/avengers-doomsday", "availability": "https://schema.org/InStock"}, "videoFormat": "4K Barco HDR", "url": "https://cinemaxxing.co/"}, {"@context": "https://schema.org", "@type": "ScreeningEvent", "name": "Dune: Part Three", "startDate": "2026-12-17T17:00:00-06:00", "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "workPresented": {"@type": "Movie", "name": "Dune: Part Three", "dateCreated": "2026", "sameAs": "https://letterboxd.com/tmdb/1170608/"}, "location": {"@type": "MovieTheater", "name": "Alamo Drafthouse", "address": {"@type": "PostalAddress", "addressLocality": "Austin", "addressCountry": "US", "addressRegion": "TX (multiple locations)"}}, "offers": {"@type": "Offer", "url": "https://drafthouse.com/austin/show/dune-part-three", "availability": "https://schema.org/InStock"}, "videoFormat": "4K Barco HDR", "url": "https://cinemaxxing.co/"}, {"@context": "https://schema.org", "@type": "ScreeningEvent", "name": "Behemoth!", "startDate": "2026-12-17T08:20:00-06:00", "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "workPresented": {"@type": "Movie", "name": "Behemoth!", "dateCreated": "2026", "sameAs": "https://letterboxd.com/tmdb/1452168/"}, "location": {"@type": "MovieTheater", "name": "Violet Crown Cinema", "address": {"@type": "PostalAddress", "addressLocality": "Austin", "addressCountry": "US", "addressRegion": "TX"}}, "offers": {"@type": "Offer", "url": "https://austin.violetcrown.com/checkout/showing/behemoth/4492280/", "availability": "https://schema.org/InStock"}, "url": "https://cinemaxxing.co/"}, {"@context": "https://schema.org", "@type": "ScreeningEvent", "name": "Behemoth!", "startDate": "2026-12-17T11:50:00-06:00", "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "workPresented": {"@type": "Movie", "name": "Behemoth!", "dateCreated": "2026", "sameAs": "https://letterboxd.com/tmdb/1452168/"}, "location": {"@type": "MovieTheater", "name": "Violet Crown Cinema", "address": {"@type": "PostalAddress", "addressLocality": "Austin", "addressCountry": "US", "addressRegion": "TX"}}, "offers": {"@type": "Offer", "url": "https://austin.violetcrown.com/checkout/showing/behemoth/4492279/", "availability": "https://schema.org/InStock"}, "url": "https://cinemaxxing.co/"}, {"@context": "https://schema.org", "@type": "ScreeningEvent", "name": "The Hunger Games: Sunrise On The Reaping", "startDate": "2026-12-17T08:30:00-06:00", "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "workPresented": {"@type": "Movie", "name": "The Hunger Games: Sunrise On The Reaping", "dateCreated": "2026", "sameAs": "https://letterboxd.com/tmdb/1300968/"}, "location": {"@type": "MovieTheater", "name": "Violet Crown Cinema", "address": {"@type": "PostalAddress", "addressLocality": "Austin", "addressCountry": "US", "addressRegion": "TX"}}, "offers": {"@type": "Offer", "url": "https://austin.violetcrown.com/checkout/showing/the-hunger-games-sunrise-on-the-reaping/4515682/", "availability": "https://schema.org/InStock"}, "url": "https://cinemaxxing.co/"}, {"@context": "https://schema.org", "@type": "ScreeningEvent", "name": "The Hunger Games: Sunrise On The Reaping", "startDate": "2026-12-17T12:40:00-06:00", "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "workPresented": {"@type": "Movie", "name": "The Hunger Games: Sunrise On The Reaping", "dateCreated": "2026", "sameAs": "https://letterboxd.com/tmdb/1300968/"}, "location": {"@type": "MovieTheater", "name": "Violet Crown Cinema", "address": {"@type": "PostalAddress", "addressLocality": "Austin", "addressCountry": "US", "addressRegion": "TX"}}, "offers": {"@type": "Offer", "url": "https://austin.violetcrown.com/checkout/showing/the-hunger-games-sunrise-on-the-reaping/4492276/", "availability": "https://schema.org/InStock"}, "url": "https://cinemaxxing.co/"}, {"@context": "https://schema.org", "@type": "ScreeningEvent", "name": "The Hunger Games: Sunrise On The Reaping", "startDate": "2026-12-17T18:00:00-06:00", "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "workPresented": {"@type": "Movie", "name": "The Hunger Games: Sunrise On The Reaping", "dateCreated": "2026", "sameAs": "https://letterboxd.com/tmdb/1300968/"}, "location": {"@type": "MovieTheater", "name": "Violet Crown Cinema", "address": {"@type": "PostalAddress", "addressLocality": "Austin", "addressCountry": "US", "addressRegion": "TX"}}, "offers": {"@type": "Offer", "url": "https://austin.violetcrown.com/checkout/showing/the-hunger-games-sunrise-on-the-reaping/4492275/", "availability": "https://schema.org/InStock"}, "url": "https://cinemaxxing.co/"}, {"@context": "https://schema.org", "@type": "ScreeningEvent", "name": "Club Kid", "startDate": "2026-12-17T08:40:00-06:00", "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "workPresented": {"@type": "Movie", "name": "Club Kid", "dateCreated": "2026", "sameAs": "https://letterboxd.com/tmdb/1585239/"}, "location": {"@type": "MovieTheater", "name": "Violet Crown Cinema", "address": {"@type": "PostalAddress", "addressLocality": "Austin", "addressCountry": "US", "addressRegion": "TX"}}, "offers": {"@type": "Offer", "url": "https://austin.violetcrown.com/checkout/showing/club-kid/4507231/", "availability": "https://schema.org/InStock"}, "url": "https://cinemaxxing.co/"}, {"@context": "https://schema.org", "@type": "ScreeningEvent", "name": "Club Kid", "startDate": "2026-12-17T11:10:00-06:00", "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "workPresented": {"@type": "Movie", "name": "Club Kid", "dateCreated": "2026", "sameAs": "https://letterboxd.com/tmdb/1585239/"}, "location": {"@type": "MovieTheater", "name": "Violet Crown Cinema", "address": {"@type": "PostalAddress", "addressLocality": "Austin", "addressCountry": "US", "addressRegion": "TX"}}, "offers": {"@type": "Offer", "url": "https://austin.violetcrown.com/checkout/showing/club-kid/4507230/", "availability": "https://schema.org/InStock"}, "url": "https://cinemaxxing.co/"}, {"@context": "https://schema.org", "@type": "ScreeningEvent", "name": "I Play Rocky", "startDate": "2026-12-17T11:25:00-06:00", "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "workPresented": {"@type": "Movie", "name": "I Play Rocky", "dateCreated": "2026", "sameAs": "https://letterboxd.com/tmdb/1286656/"}, "location": {"@type": "MovieTheater", "name": "Violet Crown Cinema", "address": {"@type": "PostalAddress", "addressLocality": "Austin", "addressCountry": "US", "addressRegion": "TX"}}, "offers": {"@type": "Offer", "url": "https://austin.violetcrown.com/checkout/showing/i-play-rocky/4492278/", "availability": "https://schema.org/InStock"}, "url": "https://cinemaxxing.co/"}, {"@context": "https://schema.org", "@type": "ScreeningEvent", "name": "I Play Rocky", "startDate": "2026-12-17T22:30:00-06:00", "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "workPresented": {"@type": "Movie", "name": "I Play Rocky", "dateCreated": "2026", "sameAs": "https://letterboxd.com/tmdb/1286656/"}, "location": {"@type": "MovieTheater", "name": "Violet Crown Cinema", "address": {"@type": "PostalAddress", "addressLocality": "Austin", "addressCountry": "US", "addressRegion": "TX"}}, "offers": {"@type": "Offer", "url": "https://austin.violetcrown.com/checkout/showing/i-play-rocky/4492277/", "availability": "https://schema.org/InStock"}, "url": "https://cinemaxxing.co/"}, {"@context": "https://schema.org", "@type": "ScreeningEvent", "name": "Dune", "startDate": "2026-12-17T12:10:00-06:00", "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "workPresented": {"@type": "Movie", "name": "Dune", "dateCreated": "2021", "sameAs": "https://letterboxd.com/tmdb/438631/"}, "location": {"@type": "MovieTheater", "name": "Alamo Drafthouse", "address": {"@type": "PostalAddress", "addressLocality": "Austin", "addressCountry": "US", "addressRegion": "TX (multiple locations)"}}, "offers": {"@type": "Offer", "url": "https://drafthouse.com/austin/show/dune-2021", "availability": "https://schema.org/InStock"}, "url": "https://cinemaxxing.co/"}, {"@context": "https://schema.org", "@type": "ScreeningEvent", "name": "Avengers: Doomsday", "startDate": "2026-12-17T14:15:00-06:00", "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "workPresented": {"@type": "Movie", "name": "Avengers: Doomsday", "dateCreated": "2026", "sameAs": "https://letterboxd.com/tmdb/1003596/"}, "location": {"@type": "MovieTheater", "name": "Violet Crown Cinema", "address": {"@type": "PostalAddress", "addressLocality": "Austin", "addressCountry": "US", "addressRegion": "TX"}}, "offers": {"@type": "Offer", "url": "https://austin.violetcrown.com/checkout/showing/avengers-doomsday/3729297/", "availability": "https://schema.org/InStock"}, "url": "https://cinemaxxing.co/"}, {"@context": "https://schema.org", "@type": "ScreeningEvent", "name": "Avengers: Doomsday", "startDate": "2026-12-17T18:00:00-06:00", "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "workPresented": {"@type": "Movie", "name": "Avengers: Doomsday", "dateCreated": "2026", "sameAs": "https://letterboxd.com/tmdb/1003596/"}, "location": {"@type": "MovieTheater", "name": "Violet Crown Cinema", "address": {"@type": "PostalAddress", "addressLocality": "Austin", "addressCountry": "US", "addressRegion": "TX"}}, "offers": {"@type": "Offer", "url": "https://austin.violetcrown.com/checkout/showing/avengers-doomsday/3729298/", "availability": "https://schema.org/InStock"}, "url": "https://cinemaxxing.co/"}, {"@context": "https://schema.org", "@type": "ScreeningEvent", "name": "Avengers: Doomsday", "startDate": "2026-12-17T19:00:00-06:00", "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "workPresented": {"@type": "Movie", "name": "Avengers: Doomsday", "dateCreated": "2026", "sameAs": "https://letterboxd.com/tmdb/1003596/"}, "location": {"@type": "MovieTheater", "name": "Violet Crown Cinema", "address": {"@type": "PostalAddress", "addressLocality": "Austin", "addressCountry": "US", "addressRegion": "TX"}}, "offers": {"@type": "Offer", "url": "https://austin.violetcrown.com/checkout/showing/avengers-doomsday/3729299/", "availability": "https://schema.org/InStock"}, "url": "https://cinemaxxing.co/"}, {"@context": "https://schema.org", "@type": "ScreeningEvent", "name": "Avengers: Doomsday", "startDate": "2026-12-17T21:35:00-06:00", "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "workPresented": {"@type": "Movie", "name": "Avengers: Doomsday", "dateCreated": "2026", "sameAs": "https://letterboxd.com/tmdb/1003596/"}, "location": {"@type": "MovieTheater", "name": "Violet Crown Cinema", "address": {"@type": "PostalAddress", "addressLocality": "Austin", "addressCountry": "US", "addressRegion": "TX"}}, "offers": {"@type": "Offer", "url": "https://austin.violetcrown.com/checkout/showing/avengers-doomsday/3729300/", "availability": "https://schema.org/InStock"}, "url": "https://cinemaxxing.co/"}, {"@context": "https://schema.org", "@type": "ScreeningEvent", "name": "Avengers: Doomsday", "startDate": "2026-12-17T22:15:00-06:00", "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "workPresented": {"@type": "Movie", "name": "Avengers: Doomsday", "dateCreated": "2026", "sameAs": "https://letterboxd.com/tmdb/1003596/"}, "location": {"@type": "MovieTheater", "name": "Violet Crown Cinema", "address": {"@type": "PostalAddress", "addressLocality": "Austin", "addressCountry": "US", "addressRegion": "TX"}}, "offers": {"@type": "Offer", "url": "https://austin.violetcrown.com/checkout/showing/avengers-doomsday/4507234/", "availability": "https://schema.org/InStock"}, "url": "https://cinemaxxing.co/"}, {"@context": "https://schema.org", "@type": "ScreeningEvent", "name": "Dune: Part Three", "startDate": "2026-12-17T14:40:00-06:00", "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "workPresented": {"@type": "Movie", "name": "Dune: Part Three", "dateCreated": "2026", "sameAs": "https://letterboxd.com/tmdb/1170608/"}, "location": {"@type": "MovieTheater", "name": "Violet Crown Cinema", "address": {"@type": "PostalAddress", "addressLocality": "Austin", "addressCountry": "US", "addressRegion": "TX"}}, "offers": {"@type": "Offer", "url": "https://austin.violetcrown.com/checkout/showing/dune-part-three/4182999/", "availability": "https://schema.org/InStock"}, "url": "https://cinemaxxing.co/"}, {"@context": "https://schema.org", "@type": "ScreeningEvent", "name": "Dune: Part Three", "startDate": "2026-12-17T16:00:00-06:00", "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "workPresented": {"@type": "Movie", "name": "Dune: Part Three", "dateCreated": "2026", "sameAs": "https://letterboxd.com/tmdb/1170608/"}, "location": {"@type": "MovieTheater", "name": "Violet Crown Cinema", "address": {"@type": "PostalAddress", "addressLocality": "Austin", "addressCountry": "US", "addressRegion": "TX"}}, "offers": {"@type": "Offer", "url": "https://austin.violetcrown.com/checkout/showing/dune-part-three/4183000/", "availability": "https://schema.org/InStock"}, "url": "https://cinemaxxing.co/"}, {"@context": "https://schema.org", "@type": "ScreeningEvent", "name": "Dune: Part Three", "startDate": "2026-12-17T19:15:00-06:00", "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "workPresented": {"@type": "Movie", "name": "Dune: Part Three", "dateCreated": "2026", "sameAs": "https://letterboxd.com/tmdb/1170608/"}, "location": {"@type": "MovieTheater", "name": "Violet Crown Cinema", "address": {"@type": "PostalAddress", "addressLocality": "Austin", "addressCountry": "US", "addressRegion": "TX"}}, "offers": {"@type": "Offer", "url": "https://austin.violetcrown.com/checkout/showing/dune-part-three/4183001/", "availability": "https://schema.org/InStock"}, "url": "https://cinemaxxing.co/"}, {"@context": "https://schema.org", "@type": "ScreeningEvent", "name": "Dune: Part Three", "startDate": "2026-12-17T21:20:00-06:00", "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "workPresented": {"@type": "Movie", "name": "Dune: Part Three", "dateCreated": "2026", "sameAs": "https://letterboxd.com/tmdb/1170608/"}, "location": {"@type": "MovieTheater", "name": "Violet Crown Cinema", "address": {"@type": "PostalAddress", "addressLocality": "Austin", "addressCountry": "US", "addressRegion": "TX"}}, "offers": {"@type": "Offer", "url": "https://austin.violetcrown.com/checkout/showing/dune-part-three/4183002/", "availability": "https://schema.org/InStock"}, "url": "https://cinemaxxing.co/"}, {"@context": "https://schema.org", "@type": "ScreeningEvent", "name": "Fatherland", "startDate": "2026-12-17T17:15:00-06:00", "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "workPresented": {"@type": "Movie", "name": "Fatherland", "dateCreated": "2026", "sameAs": "https://letterboxd.com/tmdb/1437696/"}, "location": {"@type": "MovieTheater", "name": "Austin Film Society Cinema", "address": {"@type": "PostalAddress", "addressLocality": "Austin", "addressCountry": "US", "addressRegion": "TX"}}, "offers": {"@type": "Offer", "url": "https://austinfilmsociety.my.salesforce-sites.com/ticket/#/instances/a3Cjr000001JCOHEA4", "availability": "https://schema.org/InStock"}, "url": "https://cinemaxxing.co/"}, {"@context": "https://schema.org", "@type": "ScreeningEvent", "name": "Gentlemen Prefer Blondes", "startDate": "2026-12-17T18:00:00-06:00", "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "workPresented": {"@type": "Movie", "name": "Gentlemen Prefer Blondes", "dateCreated": "1953", "sameAs": "https://letterboxd.com/tmdb/759/"}, "location": {"@type": "MovieTheater", "name": "Austin Film Society Cinema", "address": {"@type": "PostalAddress", "addressLocality": "Austin", "addressCountry": "US", "addressRegion": "TX"}}, "offers": {"@type": "Offer", "url": "https://austinfilmsociety.my.salesforce-sites.com/ticket/#/instances/a3CUQ00000ZhQKs2AN", "availability": "https://schema.org/InStock"}, "url": "https://cinemaxxing.co/"}, {"@context": "https://schema.org", "@type": "ScreeningEvent", "name": "White Christmas", "startDate": "2026-12-17T19:00:00-06:00", "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "workPresented": {"@type": "Movie", "name": "White Christmas", "dateCreated": "1954", "sameAs": "https://letterboxd.com/tmdb/13368/"}, "location": {"@type": "MovieTheater", "name": "Paramount Theatre", "address": {"@type": "PostalAddress", "addressLocality": "Austin", "addressCountry": "US", "addressRegion": "TX (downtown)"}}, "offers": {"@type": "Offer", "url": "https://tickets.austintheatre.org/14385/14388", "availability": "https://schema.org/InStock"}, "url": "https://cinemaxxing.co/"}, {"@context": "https://schema.org", "@type": "ScreeningEvent", "name": "Death Spa", "startDate": "2026-12-17T19:00:00-06:00", "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "workPresented": {"@type": "Movie", "name": "Death Spa", "dateCreated": "1988", "sameAs": "https://letterboxd.com/tmdb/28389/"}, "location": {"@type": "MovieTheater", "name": "We Luv Video", "address": {"@type": "PostalAddress", "addressLocality": "Austin", "addressCountry": "US", "addressRegion": "TX"}}, "offers": {"@type": "Offer", "url": "https://store.weluvvideo.org/events/death-spa", "availability": "https://schema.org/InStock"}, "url": "https://cinemaxxing.co/"}, {"@context": "https://schema.org", "@type": "ScreeningEvent", "name": "All of a Sudden", "startDate": "2026-12-17T19:30:00-06:00", "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "workPresented": {"@type": "Movie", "name": "All of a Sudden", "dateCreated": "2026", "sameAs": "https://letterboxd.com/tmdb/1476614/"}, "location": {"@type": "MovieTheater", "name": "Austin Film Society Cinema", "address": {"@type": "PostalAddress", "addressLocality": "Austin", "addressCountry": "US", "addressRegion": "TX"}}, "offers": {"@type": "Offer", "url": "https://austinfilmsociety.my.salesforce-sites.com/ticket/#/instances/a3Cjr000001JQKnEAO", "availability": "https://schema.org/InStock"}, "url": "https://cinemaxxing.co/"}, {"@context": "https://schema.org", "@type": "ScreeningEvent", "name": "Pillion", "startDate": "2026-12-17T19:30:00-06:00", "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "workPresented": {"@type": "Movie", "name": "Pillion", "dateCreated": "2025", "sameAs": "https://letterboxd.com/tmdb/1287141/"}, "location": {"@type": "MovieTheater", "name": "Hyperreal Film Club", "address": {"@type": "PostalAddress", "addressLocality": "Austin", "addressCountry": "US", "addressRegion": "TX"}}, "offers": {"@type": "Offer", "url": "https://hyperrealfilm.club/events/12-17/pillion-movie-screening", "availability": "https://schema.org/InStock"}, "url": "https://cinemaxxing.co/"}, {"@context": "https://schema.org", "@type": "ScreeningEvent", "name": "The Unbearable Lightness of Being", "startDate": "2026-12-17T20:15:00-06:00", "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "workPresented": {"@type": "Movie", "name": "The Unbearable Lightness of Being", "dateCreated": "1988", "sameAs": "https://letterboxd.com/tmdb/10644/"}, "location": {"@type": "MovieTheater", "name": "Austin Film Society Cinema", "address": {"@type": "PostalAddress", "addressLocality": "Austin", "addressCountry": "US", "addressRegion": "TX"}}, "offers": {"@type": "Offer", "url": "https://austinfilmsociety.my.salesforce-sites.com/ticket/#/instances/a3CUQ00000ZhUeb2AF", "availability": "https://schema.org/InStock"}, "url": "https://cinemaxxing.co/"}]</script>  <div id="glass-wrapper"></div>
   <script defer src="/s/glass/container.js?v=a6b1041d"></script>
   <script defer src="/s/glass/button.js?v=a6b1041d"></script>
   <script defer src="/s/glass/glass-return-to-top.js?v=a6b1041d"></script>
