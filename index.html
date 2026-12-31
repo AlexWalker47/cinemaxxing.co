@@ -108,14 +108,14 @@
 <h1 class="sr-only">Austin Movie Showtimes This Week — IMAX, 70mm, 35mm Film Prints &amp; Repertory</h1>
 <!-- Day selector — today + the next days; each backed by a tinted poster from that day -->
 <div class="week-days" id="weekDays" role="tablist" aria-label="Pick a day">
-  <button class="week-day week-day-on" data-iso="2026-12-30" role="tab"
-          aria-selected="true" type="button"
-          style="--day-tint: var(--f-70mm); --day-bg: url('https://image.tmdb.org/t/p/w500/m6BxrwE9RL6ly1B7841n7UTSCQE.jpg')">
+  <button class="week-day" data-iso="2026-12-30" role="tab"
+          aria-selected="false" type="button"
+          style="--day-tint: var(--f-70mm)">
     <span class="week-day-dow"><span class="dow-lg js-daypart" data-sunset="1798674000000">Tonight</span><span class="dow-sm js-daypart" data-sunset="1798674000000">Today</span></span>
     <span class="week-day-date">Dec 30</span>
   </button>
-  <button class="week-day" data-iso="2026-12-31" role="tab"
-          aria-selected="false" type="button"
+  <button class="week-day week-day-on" data-iso="2026-12-31" role="tab"
+          aria-selected="true" type="button"
           style="--day-tint: var(--f-imax); --day-bg: url('https://image.tmdb.org/t/p/w500/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg')">
     <span class="week-day-dow"><span class="dow-lg">Tomorrow</span><span class="dow-sm">Thu</span></span>
     <span class="week-day-date">Dec 31</span>
@@ -184,59 +184,15 @@
 
 <!-- One day's By-Format / By-Time views at a time — same shared macros as Tonight -->
 <div class="week-body" id="weekBody">
-  <div class="dayviews" data-iso="2026-12-30">
+  <div class="dayviews" data-iso="2026-12-30" hidden>
     <div class="view view-format">
-  <section class="psec" data-format="more">
-    <div class="psec-h"><span class="fmt-badge badge-more">More Tonight</span></div>
-    <ul class="posters">
-<li class="ptile" data-venues="Alamo Drafthouse" data-format="more" data-film="Mars Attacks!">
-  <button class="ptile-btn" type="button" aria-haspopup="dialog">
-    <span class="ptile-poster">
-<img src="https://image.tmdb.org/t/p/w500/m6BxrwE9RL6ly1B7841n7UTSCQE.jpg" alt="Mars Attacks!" loading="lazy">      <span class="ptile-times">
-<span class="ptime">11:15 PM</span>      </span>
-    </span>
-    <span class="ptile-title">Mars Attacks! <span class="yr">1996</span></span>
-  </button>
-  <template class="ptile-detail">
-    <div class="fdetail">
-      <div class="fdetail-poster"><img src="https://image.tmdb.org/t/p/w500/m6BxrwE9RL6ly1B7841n7UTSCQE.jpg" alt=""></div>
-      <div class="fdetail-main">
-        <h3 class="fdetail-title">Mars Attacks! <span class="yr">1996</span></h3>
-<div class="fdetail-facts">1h 46m · Comedy · Tim Burton</div><a class="film-lb" href="https://letterboxd.com/tmdb/75/" target="_blank" rel="noopener">Letterboxd ↗</a><p class="fdetail-syn">A fleet of Martian spacecraft surrounds the world&#39;s major cities and all of humanity waits to see if the extraterrestrial visitors have, as they claim, &#34;come in peace.&#34; U.S. President James Dale receives assurance from science professor Donald Kessler that the Martians&#39; mission is a friendly one. But when a peaceful exchange ends in the total annihilation of the U.S. Congress, military men call for a full-scale nuclear retaliation.</p>        <div class="fdetail-venues">
-          <div class="fv">
-            <div class="fv-name">Alamo Lakeline</div>
-            <div class="times">
-<a class="t" href="https://drafthouse.com/austin/show/mars-attacks" target="_blank" rel="noopener">11:15 PM</a>            </div>
-          </div>
-        </div>
-      </div>
-<div class="fdetail-venue-icons" aria-hidden="true"><img src="/s/logos/alamo.png?v=51b6339e" alt=""></div>    </div>
-  </template>
-</li>
-    </ul>
-  </section>
 </div>
 
     <div class="view view-time">
-  <section class="tslot">
-    <div class="tslot-h"><span class="tslot-time">11:15 PM</span></div>
-    <ul class="tslot-films">
-      <li class="tcard" data-format="other" data-venues="Alamo Drafthouse" data-film="Mars Attacks!">
-        <button class="tcard-btn" type="button" aria-haspopup="dialog">
-          <span class="tcard-poster">
-<img src="https://image.tmdb.org/t/p/w500/m6BxrwE9RL6ly1B7841n7UTSCQE.jpg" alt="" loading="lazy">          </span>
-          <span class="tcard-body">
-            <span class="tcard-title">Mars Attacks! <span class="yr">1996</span></span>
-            <span class="tcard-venue">Alamo Lakeline</span>
-          </span>
-        </button>
-      </li>
-    </ul>
-  </section>
 </div>
 
   </div>
-  <div class="dayviews" data-iso="2026-12-31" hidden>
+  <div class="dayviews" data-iso="2026-12-31">
     <div class="view view-format">
   <section class="psec" data-format="70mm">
     <div class="psec-h"><span class="fmt-badge badge-70mm">70mm</span></div>
